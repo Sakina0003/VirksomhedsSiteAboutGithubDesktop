@@ -356,6 +356,68 @@ img {
   background-color: #f2f2f2;
   border-radius: 2px;
 }
+/* Gör så att headern kan förankra den absoluta menyn */
+.site-header {
+  position: relative;
+}
+
+/* Dölj mobilmenyn som standard */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* Hamnar direkt under headern */
+  right: 16px;
+  left: auto;
+  width: 220px;
+  background-color: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  border-bottom: 1px solid #eaeaea;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  z-index: 99;
+  overflow: hidden;
+}
+
+/* När klassen .active läggs på visas menyn */
+.mobile-menu.active {
+  display: block;
+}
+
+/* Styling för menylänkar */
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu li {
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.mobile-menu a {
+  display: block;
+  padding: 16px 20px;
+  color: #333333;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.mobile-menu a:hover {
+  background-color: #f9f9f9;
+  color: #2b7a78;
+}
+
+/* Dölj alltid mobilmenyn i desktop-läget */
+@media (min-width: 768px) {
+  .mobile-menu,
+  .mobile-menu.active {
+    display: none;
+  }
+}
 @media (min-width: 768px) {
   /* Dölj hamburgarmenyn på desktop */
   .hamburger-btn {

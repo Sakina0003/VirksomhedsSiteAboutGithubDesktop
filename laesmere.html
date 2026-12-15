@@ -34,6 +34,17 @@
             <span class="bar"></span>
           </button>
 
+          <!-- MOBILMENY MED LÄNKAR -->
+          <nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigation">
+            <ul>
+              <li><a href="index.html">Forside</a></li>
+              <li><a href="produkside.html">Våres produkter</a></li>
+              <li><a href="leasmere.html">Læs mere</a></li>
+              <li><a href="About.html">Om os</a></li>
+              <li><a href="kontakt.html">Kontakt os</a></li>
+            </ul>
+          </nav>
+
           <!-- Ikoner (Syns bara på desktop) -->
           <nav class="header-actions" aria-label="Brugermenu">
             <button class="icon-btn" aria-label="Søg på siden">
@@ -247,5 +258,13 @@
         <!-- /faq-grid -->
       </section>
     </main>
+    <script>
+      const hamburgerBtn = document.querySelector(".hamburger-btn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      hamburgerBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("active");
+      });
+    </script>
   </body>
 </html>
