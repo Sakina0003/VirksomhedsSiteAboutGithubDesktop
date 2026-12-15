@@ -1,0 +1,334 @@
+/* =================================
+   GENERELLE INDSTILLINGER
+================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =================================
+  FONTS
+================================= */
+.mouse-memoirs-regular {
+  font-family: "Mouse Memoirs", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dm-sans {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* =================================
+   ABOUT SIDE
+================================= */
+/**Introduktion**/
+.grid_aboutIntro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+
+  max-width: 1100px;
+  margin-inline: auto; /**centrere gridet**/
+}
+
+.section_aboutIntro {
+  padding: 4rem 2rem;
+}
+
+/**Vores team**/
+.section_aboutTeam {
+  padding: 4rem 2rem;
+}
+
+.grid_aboutTeam {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.grid_aboutTeam h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.TeamKort img {
+  width: 85%;
+  margin-inline: auto;
+}
+.TeamKort {
+  text-align: center;
+}
+
+/**værdikort**/
+.section_aboutVaerdier {
+  padding: 4rem 2rem;
+}
+
+.grid_aboutVaerdier {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.grid_aboutVaerdier h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.vaerdiord1,
+.vaerdiord2,
+.vaerdiord3 {
+  text-align: center;
+}
+
+.vaerdiord1 img,
+.vaerdiord2 img,
+.vaerdiord3 img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  margin-inline: auto;
+}
+
+/* HISTORIE */
+.section_aboutHistorie {
+  padding: 4rem 2rem;
+}
+
+.grid_aboutHistorie {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+/* INTRO */
+.historieIntro {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+/* TIDSLINJE */
+.historyTimeline {
+  grid-column: 1 / -1;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  position: relative;
+}
+
+/* Den stiplede linje */
+.historyTimeline::before {
+  content: "";
+  position: absolute;
+
+  top: 2.4rem;
+  left: 0;
+  right: 0;
+
+  border-top: 1px dashed #c9b99f;
+}
+
+/* Årstal og prikker */
+.historyMilestone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+
+  position: relative;
+  z-index: 1;
+}
+
+.history_dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #333;
+}
+
+/* HISTORIEKORT */
+.historyCard {
+  padding: 1rem;
+  background-color: #fff3df;
+}
+
+/* Ikon og overskrift */
+.history_heading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.history_heading img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+/**END SECTION**/
+
+.section_aboutEnd {
+  background-color: #35598c;
+  border-radius: 20px;
+  padding: 2rem 1rem;
+  margin: 2rem;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.grid_aboutEnd {
+  display: grid;
+  place-items: center;
+  min-height: 180px;
+}
+
+/* HISTORIEKORT: DESKTOP */
+.historyCards {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+/* =================================
+   MOBILVERSION
+================================= */
+
+@media (max-width: 768px) {
+  /* INTRO */
+  .section_aboutIntro {
+    padding: 1rem;
+  }
+
+  .grid_aboutIntro {
+    grid-template-columns: 1fr;
+    background-color: #ff9434;
+    color: #411708;
+    border-radius: 15px;
+    padding: 1.5rem;
+  }
+
+  .grid_aboutIntro img {
+    display: none;
+  }
+
+  /* TEAM */
+  .section_aboutTeam {
+    padding: 1rem;
+  }
+
+  .grid_aboutTeam {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .grid_aboutTeam h2 {
+    background-color: #a84e35;
+    padding: 0.75rem;
+  }
+
+  .TeamKort {
+    border: 1px solid #d5b99e;
+    background-color: #fff3df;
+  }
+
+  .TeamKort img {
+    width: 100%;
+  }
+
+  /* KERNEVÆRDIER */
+  .section_aboutVaerdier {
+    background-color: #4a6923;
+    padding: 1.5rem 1rem;
+  }
+
+  .grid_aboutVaerdier {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .grid_aboutVaerdier h2 {
+    color: white;
+  }
+
+  .vaerdiord1,
+  .vaerdiord2,
+  .vaerdiord3 {
+    background-color: #fff3df;
+    border-radius: 12px;
+    padding: 1rem;
+  }
+
+  /* HISTORIE */
+  .section_aboutHistorie {
+    padding: 1rem;
+  }
+
+  .grid_aboutHistorie {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .historieIntro {
+    background-color: #35598c;
+    color: #fbf3e2;
+    padding: 1rem;
+  }
+
+  .historyTimeline {
+    display: none;
+  }
+
+  .historyCards {
+    display: flex;
+    overflow-x: auto;
+    gap: 0.75rem;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem;
+  }
+
+  .historyCard {
+    flex: 0 0 85%;
+    scroll-snap-align: start;
+  }
+
+  .history_year {
+    display: block;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+  }
+
+  /* AFSLUTNING */
+  .section_aboutEnd {
+    margin: 1rem;
+    padding: 1.5rem;
+    border-radius: 15px;
+    background-color: #ff9434;
+    color: #411708;
+  }
+
+  .grid_aboutEnd {
+    min-height: 100px;
+  }
+}
