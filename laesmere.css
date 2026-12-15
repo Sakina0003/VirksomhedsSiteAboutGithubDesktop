@@ -1,0 +1,371 @@
+/* 1. GRUNDINSTÄLLNINGAR & BILDER */
+body {
+  font-family: DM Sans;
+  margin: 0;
+  background-color: #fbf3e2;
+  color: #333;
+}
+
+main {
+  padding: 16px;
+}
+
+/*font*/
+h1,
+h2,
+h3 {
+  font-family: Mouse Memoirs;
+}
+
+h4,
+p,
+.meta-info {
+  font-family: DM Sans;
+}
+
+h1 {
+  font-size: 2rem;
+}
+.meta-info {
+  font-size: 0.8rem;
+}
+/* Gör så att ALLA bilder automatiskt anpassar sig efter sitt kort */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* 2. SLIDER FÖR KORTEN (MOBIL-SCROLL) */
+.article-slider,
+.wellness-slider {
+  display: flex; /* Lägger korten på rad bredvid varandra */
+  overflow-x: auto; /* Gör så att man kan scrolla åt höger */
+  gap: 16px; /* Mellanrum mellan korten */
+  padding-bottom: 16px; /* Utrymme för scrollbar */
+  scroll-snap-type: x mandatory; /* Gör att korten "snäpper" snyggt vid scroll */
+}
+
+/* 3. UTSEENDE OCH STORLEK PÅ KORTEN */
+.article-card,
+.wellness-card {
+  flex: 0 0 85%; /* Varje kort tar upp 85% av skärmbredden */
+  scroll-snap-align: start; /* Snäpper fast vid vänsterkanten */
+  background: #ffffff;
+  border: 3px solid #411708;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* 4. RUBRIKER OCH SEKTIONSHUVUD */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.articles-section,
+.wellness-section {
+  position: relative;
+}
+.scroll-arrow {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  z-index: 10;
+  background: #ffffffa9;
+  border: 3px solid #411708;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* 5. ENKEL STYLING FÖR FAQ (DETAILS) */
+.faq-section {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.faq-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+  color: #222;
+}
+
+/* Kategori-rubriker (Sundhed & Foder etc.) */
+.faq-category {
+  margin-bottom: 28px;
+}
+
+.faq-category h3 {
+  font-size: 1.15rem;
+  color: #444;
+  margin-bottom: 12px;
+  padding-left: 4px;
+}
+
+/* Enskilt FAQ-kort */
+.faq-item {
+  background-color: #ffffff;
+  border-radius: 12px; /* Mjuka rundade hörn */
+  border: 1px solid #ebebeb; /* Subtil ljusgrå ram */
+  margin-bottom: 12px; /* Luft mellan frågorna */
+  padding: 16px 20px; /* Luft inuti kortet */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03); /* Mycket mjuk skugga */
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover-effekt – gör kortet inbjudande att klicka på */
+.faq-item:hover {
+  border-color: #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Frågerubriken (klickbar) */
+.faq-item summary {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  cursor: pointer;
+  list-style: none; /* Döljer standard-pilen om man vill ha renare yta */
+  position: relative;
+  padding-right: 24px;
+}
+
+/* Custom klick-pil (plus/minus eller vinkel) */
+.faq-item summary::-webkit-details-marker {
+  display: none; /* Döljer standardpilen i Safari/Chrome */
+}
+
+.faq-item summary::after {
+  content: "＋"; /* Visar plustecken i stängt läge */
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  color: #000000;
+  transition: transform 0.2s;
+}
+
+/* När frågan är ÖPPEN (details[open]) */
+.faq-item[open] {
+  background-color: #ffffff;
+  border-color: #cce3f0; /* Subtil blå/grön markering */
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.faq-item[open] summary::after {
+  content: "－"; /* Ändras till minustecken när öppen */
+  color: #2b7a78;
+}
+
+/* Svaret / Innehållet när det fälls ut */
+.faq-item p {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0; /* Mjuk linje som skiljer fråga och svar */
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.6; /* Luftigare radavstånd */
+}
+
+.faq-item p a {
+  color: #2b7a78;
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  /* 1. MAXBREDD OCH MARGINALER (LIKA FÖR HELA SIDAN) */
+  main {
+    max-width: auto;
+    margin: 0 auto;
+    padding: 40px 32px;
+  }
+
+  /* Dölj mobil-pilarna */
+  .scroll-arrow {
+    display: none;
+  }
+
+  /* 2. HERO (SÖKFÄLT & TEXT) */
+  .hero {
+    text-align: left;
+    width: 100%;
+    margin-bottom: 56px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .hero p,
+  .hero .hero-ingress {
+    max-width: 700px;
+  }
+
+  .search-box {
+    max-width: 600px;
+    margin: 24px 0 0 0;
+  }
+
+  /* 3. ARTIKLAR OCH WELLNESS (3 KOLUMNER) */
+  .article-slider,
+  .wellness-slider {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+
+  .article-card,
+  .wellness-card {
+    flex: none;
+    width: auto;
+  }
+
+  /* 4. FAQ I 3 KOLUMNER BREDVID VARANDRA OCH LIKA BRED SOM ÖVRIGA SEKTIONER */
+  .faq-section {
+    width: 100%;
+    margin-top: 56px;
+  }
+
+  .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 kategorier bredvid varandra */
+    gap: 24px;
+    align-items: start;
+  }
+}
+
+/* ==========================================================================
+   HEADER & NAVIGERING
+   ========================================================================== */
+
+.site-header {
+  background-color: #2d527e;
+  border-bottom: 1px solid #eaeaea;
+  padding: 12px 16px;
+  position: sticky; /* Gör att headern stannar kvar överst när man scrollar */
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between; /* Logotyp till vänster, ikoner till höger */
+  align-items: center; /* Centrerar allt vertikalt */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* VÄNSTER SIDA: LOGOTYP & NAMN */
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Mellanrum mellan den runda logon och texten */
+  text-decoration: none;
+  color: #111111;
+}
+
+.logo-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%; /* Gör bildhållaren helt rund */
+  overflow: hidden;
+  background-color: #eeeeee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dddddd;
+}
+
+.logo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #fbf3e2;
+  font-family: Mouse Memoirs;
+  font-size: 1.5rem;
+}
+
+/* HÖGER SIDA: VERKTYGSIKONER */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Avstånd mellan ikonerna */
+}
+
+.icon-btn,
+.icon-link {
+  background: none;
+  border: none;
+  color: #fbf3e2;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+  text-decoration: none;
+}
+
+/* Hover-effekt på ikonerna */
+.icon-btn:hover,
+.icon-link:hover {
+  background-color: #f2f2f2;
+  color: #2d527e;
+}
+
+/* Dölj ikonerna på mobil */
+.header-actions {
+  display: none;
+}
+
+/* Hamburgarknapp uppe i högra hörnet */
+.hamburger-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 20px;
+  padding: 0;
+}
+
+.hamburger-btn .bar {
+  width: 100%;
+  height: 2.5px;
+  background-color: #f2f2f2;
+  border-radius: 2px;
+}
+@media (min-width: 768px) {
+  /* Dölj hamburgarmenyn på desktop */
+  .hamburger-btn {
+    display: none;
+  }
+
+  /* Visa ikonerna igen på desktop */
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
