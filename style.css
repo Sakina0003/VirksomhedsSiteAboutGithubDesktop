@@ -1,6 +1,10 @@
-/* =================================
-   GENERELLE INDSTILLINGER
-================================= */
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;800&display=swap");
+/* ====================================================================
+   1. BASE SETTINGS
+   - Removes default spacing and makes images responsive
+   - Sets fonts, cream background and dark brown text
+   - Sizes come from the wireframe: desktop 1440px, mobile 402px
+   ==================================================================== */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -13,322 +17,697 @@ img {
   display: block;
 }
 
-/* =================================
-  FONTS
-================================= */
-.mouse-memoirs-regular {
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: #fbf3e2;
+  color: #411708;
+  line-height: 1.5;
+}
+
+h1,
+.vaerdi h3,
+.historyCard h3,
+.grid_aboutEnd p {
   font-family: "Mouse Memoirs", sans-serif;
   font-weight: 400;
-  font-style: normal;
 }
 
-.dm-sans {
-  font-family: "DM Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-style: normal;
+h2,
+.TeamKort h3,
+.eyebrow,
+.historyMilestone {
+  font-family: "Nunito", sans-serif;
 }
 
-/* =================================
-   ABOUT SIDE
-================================= */
-/**Introduktion**/
+main {
+  padding: 3rem 1.5rem 8rem;
+}
+
+.backLink {
+  display: block;
+  max-width: 1200px;
+  margin: 0 auto 1.5rem;
+  color: #bf522a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ====================================================================
+   2. INTRO
+   - Orange box with text on the left and image on the right
+   - Large Mouse Memoirs title with a short line below
+   ==================================================================== */
 .grid_aboutIntro {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
-
-  max-width: 1100px;
-  margin-inline: auto; /**centrere gridet**/
+  grid-template-columns: 1fr 445px;
+  align-items: center;
+  gap: 3rem;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding: 3rem 3.25rem;
+  background-color: #ff9434;
+  border-radius: 32px;
 }
 
-.section_aboutIntro {
-  padding: 4rem 2rem;
+.eyebrow {
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
 }
 
-/**Vores team**/
-.section_aboutTeam {
-  padding: 4rem 2rem;
+h1 {
+  font-size: 4.25rem;
+  line-height: 1;
 }
 
+h1::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin: 1rem 0;
+  background-color: #411708;
+}
+
+.content_aboutHero p:not(.eyebrow) {
+  font-size: 1.375rem;
+}
+.content_aboutHero p + p {
+  margin-top: 1.25rem;
+}
+
+/* ====================================================================
+   3. TEAM
+   - Dark blue heading box
+   - Three cards per row with a 2px sand-colored border
+   ==================================================================== */
 .grid_aboutTeam {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-
-  max-width: 1100px;
-  margin-inline: auto;
+  gap: 3.375rem 4.75rem;
+  max-width: 1200px;
+  margin: 5rem auto 6rem;
 }
 
 .grid_aboutTeam h2 {
   grid-column: 1 / -1;
+  padding: 1.5rem 1rem;
   text-align: center;
+  font-size: 2.25rem;
+  line-height: 1.3;
+  font-weight: 500;
+  background-color: #2d527e;
+  color: #fbf3e2;
+}
+
+.TeamKort {
+  text-align: center;
+  background-color: #fff8ec;
+  border: 2px solid #d5b99e;
+  padding-bottom: 2rem;
 }
 
 .TeamKort img {
-  width: 85%;
-  margin-inline: auto;
+  margin-bottom: 1.75rem;
 }
-.TeamKort {
-  text-align: center;
+.TeamKort h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+.TeamKort p {
+  font-size: 1.125rem;
+  padding-inline: 1rem;
 }
 
-/**værdikort**/
+/* ====================================================================
+   4. CORE VALUES
+   - Light blue background from edge to edge
+   - Three cream cards with icon, title and text
+   ==================================================================== */
 .section_aboutVaerdier {
-  padding: 4rem 2rem;
+  margin-inline: -1.5rem;
+  padding: 1.5rem 1.5rem 2.75rem;
+  background-color: #91c4ff;
 }
 
 .grid_aboutVaerdier {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-
-  max-width: 1100px;
+  gap: 1.5rem 5rem;
+  max-width: 1200px;
   margin-inline: auto;
 }
 
 .grid_aboutVaerdier h2 {
   grid-column: 1 / -1;
   text-align: center;
+  font-size: 2.75rem;
+  font-weight: 500;
+  color: #411708;
 }
 
-.vaerdiord1,
-.vaerdiord2,
-.vaerdiord3 {
+.vaerdi {
   text-align: center;
+  background-color: #fff8ec;
+  color: #411708;
+  border-radius: 24px;
+  padding: 1.75rem 1.5rem;
+  min-height: 220px;
 }
 
-.vaerdiord1 img,
-.vaerdiord2 img,
-.vaerdiord3 img {
-  width: 75px;
-  height: 75px;
+.vaerdi img {
+  width: 32px;
+  height: 32px;
   object-fit: contain;
-  margin-inline: auto;
+  margin: 0 auto 0.5rem;
+}
+.vaerdi h3 {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+.vaerdi p {
+  font-size: 1.125rem;
 }
 
-/* HISTORIE */
-.section_aboutHistorie {
-  padding: 4rem 2rem;
-}
-
+/* ====================================================================
+   5. HISTORY
+   - Dark blue heading box on a sand-colored panel
+   - Three columns with year, dashed line, dot and card
+   ==================================================================== */
 .grid_aboutHistorie {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-
-  max-width: 1100px;
-  margin-inline: auto;
+  max-width: 1200px;
+  margin: 4.5rem auto 6rem;
+  background-color: #f6e8cd;
+  padding-bottom: 1.5rem;
 }
 
-/* INTRO */
 .historieIntro {
-  grid-column: 1 / -1;
   text-align: center;
+  padding: 1rem;
+  background-color: #2d527e;
+  color: #fbf3e2;
+}
+.historieIntro h2 {
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.historieIntro p {
+  font-size: 1.125rem;
 }
 
-/* TIDSLINJE */
-.historyTimeline {
-  grid-column: 1 / -1;
-
+.historyCards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-
-  position: relative;
+  gap: 1.5rem;
+  padding: 1rem 1.5rem 0;
 }
 
-/* Den stiplede linje */
-.historyTimeline::before {
-  content: "";
-  position: absolute;
-
-  top: 2.4rem;
-  left: 0;
-  right: 0;
-
-  border-top: 1px dashed #c9b99f;
-}
-
-/* Årstal og prikker */
-.historyMilestone {
+.historyColumn {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
+}
 
+.historyMilestone {
   position: relative;
-  z-index: 1;
+  text-align: center;
+  font-size: 1.75rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 0.75rem;
 }
 
-.history_dot {
-  width: 7px;
-  height: 7px;
+/* Dashed line and dot below the year */
+.historyMilestone::before {
+  content: "";
+  position: absolute;
+  left: -0.75rem;
+  right: -0.75rem;
+  bottom: 0.75rem;
+  border-top: 1px dashed #411708;
+}
+
+.historyMilestone::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 5px);
+  bottom: calc(0.75rem - 5px);
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
-  background-color: #333;
+  background-color: #411708;
 }
 
-/* HISTORIEKORT */
 .historyCard {
-  padding: 1rem;
-  background-color: #fff3df;
+  flex: 1;
+  padding: 1.25rem;
+  background-color: #fff8ec;
+  font-size: 1.125rem;
 }
-
-/* Ikon og overskrift */
 .history_heading {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
 }
-
 .history_heading img {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   object-fit: contain;
 }
-
-/**END SECTION**/
-
-.section_aboutEnd {
-  background-color: #35598c;
-  border-radius: 20px;
-  padding: 2rem 1rem;
-  margin: 2rem;
-  max-width: 1100px;
-  margin-inline: auto;
+.historyCard h3 {
+  font-size: 1.75rem;
+  line-height: 1.2;
 }
 
-.grid_aboutEnd {
+/* ====================================================================
+   6. CLOSING SECTION
+   - Orange box with the slogan centered
+   ==================================================================== */
+.section_aboutEnd {
   display: grid;
   place-items: center;
-  min-height: 180px;
+  max-width: 1208px;
+  min-height: 320px;
+  margin-inline: auto;
+  padding: 1rem;
+  text-align: center;
+  background-color: #ff9434;
+  border-radius: 32px;
 }
 
-/* HISTORIEKORT: DESKTOP */
-.historyCards {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
+.grid_aboutEnd p {
+  font-size: 3rem;
+  line-height: 1.2;
 }
 
-/* =================================
-   MOBILVERSION
-================================= */
+/* ====================================================================
+   7. SECTION HEADING FONT
+   - Uses Mouse Memoirs, like the other headings
+   ==================================================================== */
+.grid_aboutTeam h2,
+.grid_aboutVaerdier h2,
+.historieIntro h2 {
+  font-family: "Mouse Memoirs", sans-serif;
+  font-weight: 400;
+}
 
+/* ====================================================================
+   8. MOBILE (max 768px)
+   - Hides the intro image and uses smaller text
+   - Two team cards per row, value cards stacked
+   - History cards scroll sideways
+   ==================================================================== */
 @media (max-width: 768px) {
-  /* INTRO */
-  .section_aboutIntro {
-    padding: 1rem;
+  main {
+    padding: 1.5rem 1.5rem 3rem;
+  }
+  .backLink {
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
   }
 
   .grid_aboutIntro {
     grid-template-columns: 1fr;
-    background-color: #ff9434;
-    color: #411708;
-    border-radius: 15px;
     padding: 1.5rem;
+    border-radius: 16px;
   }
-
-  .grid_aboutIntro img {
+  .img_aboutHero {
     display: none;
   }
-
-  /* TEAM */
-  .section_aboutTeam {
-    padding: 1rem;
+  .eyebrow {
+    font-size: 0.75rem;
+  }
+  h1 {
+    font-size: 2.5rem;
+  }
+  h1::after {
+    width: 32px;
+    height: 2px;
+    margin: 0.5rem 0;
+  }
+  .content_aboutHero p:not(.eyebrow) {
+    font-size: 0.875rem;
+  }
+  .content_aboutHero p + p {
+    margin-top: 0;
   }
 
   .grid_aboutTeam {
     grid-template-columns: repeat(2, 1fr);
     gap: 0.75rem;
+    margin: 2rem auto 2.5rem;
   }
-
   .grid_aboutTeam h2 {
-    background-color: #a84e35;
+    font-size: 1.25rem;
     padding: 0.75rem;
+    border-radius: 6px;
   }
-
   .TeamKort {
-    border: 1px solid #d5b99e;
-    background-color: #fff3df;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 0.75rem;
   }
-
   .TeamKort img {
-    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  .TeamKort h3 {
+    font-size: 0.875rem;
+    margin-bottom: 0;
+  }
+  .TeamKort p {
+    font-size: 0.75rem;
+    padding-inline: 0.5rem;
   }
 
-  /* KERNEVÆRDIER */
   .section_aboutVaerdier {
-    background-color: #4a6923;
-    padding: 1.5rem 1rem;
+    padding: 1rem 1.25rem;
   }
-
   .grid_aboutVaerdier {
     grid-template-columns: 1fr;
     gap: 0.75rem;
   }
-
   .grid_aboutVaerdier h2 {
-    color: white;
+    font-size: 1.25rem;
   }
 
-  .vaerdiord1,
-  .vaerdiord2,
-  .vaerdiord3 {
-    background-color: #fff3df;
-    border-radius: 12px;
-    padding: 1rem;
+  /* Icon on the left, text on the right */
+  .vaerdi {
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    column-gap: 0.75rem;
+    align-items: center;
+    text-align: left;
+    min-height: 0;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
   }
-
-  /* HISTORIE */
-  .section_aboutHistorie {
-    padding: 1rem;
+  .vaerdi img {
+    grid-row: 1 / 3;
+    width: 24px;
+    height: 24px;
+    margin: 0;
+  }
+  .vaerdi h3 {
+    font-size: 1.25rem;
+  }
+  .vaerdi p {
+    font-size: 0.8125rem;
   }
 
   .grid_aboutHistorie {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.75rem;
+    margin: 2rem -1rem 2.5rem;
+    padding-bottom: 0.75rem;
   }
-
-  .historieIntro {
-    background-color: #35598c;
-    color: #fbf3e2;
-    padding: 1rem;
+  .historieIntro h2 {
+    font-size: 1.5rem;
   }
-
-  .historyTimeline {
-    display: none;
+  .historieIntro p {
+    font-size: 0.8125rem;
   }
 
   .historyCards {
     display: flex;
     overflow-x: auto;
-    gap: 0.75rem;
     scroll-snap-type: x mandatory;
-    padding-bottom: 0.5rem;
+    scroll-padding-inline: 0.75rem;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem 0;
   }
-
-  .historyCard {
+  .historyColumn {
     flex: 0 0 85%;
     scroll-snap-align: start;
   }
-
-  .history_year {
-    display: block;
-    text-align: center;
-    margin-bottom: 0.5rem;
-    font-weight: bold;
+  .historyMilestone {
+    font-size: 1.125rem;
+    margin-bottom: 0.25rem;
+  }
+  .historyCard {
+    font-size: 0.875rem;
+    padding: 1rem;
+  }
+  .historyCard h3 {
+    font-size: 1.25rem;
+  }
+  .history_heading img {
+    width: 18px;
+    height: 18px;
   }
 
-  /* AFSLUTNING */
   .section_aboutEnd {
-    margin: 1rem;
-    padding: 1.5rem;
-    border-radius: 15px;
-    background-color: #ff9434;
-    color: #411708;
+    min-height: 97px;
+    border-radius: 16px;
+  }
+  .grid_aboutEnd p {
+    font-size: 1.625rem;
+  }
+}
+
+/* ====================================================================
+   9. MOBILE EXTRAS
+   - Ensures the history cards can scroll and shows a scrollbar
+   - Sets the section heading size on mobile
+   ==================================================================== */
+@media (max-width: 768px) {
+  .historyCards {
+    overflow-x: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: #411708 transparent;
+    padding-bottom: 0.5rem;
+  }
+  .historyCards > .historyCard {
+    flex: 0 0 85%;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid_aboutTeam h2,
+  .grid_aboutVaerdier h2,
+  .historieIntro h2 {
+    font-size: 1.75rem;
+  }
+}
+/* ====================================================================
+   10. HEADER & NAVIGATION
+   - Dark blue header with logo and brand name
+   - Mobile: hamburger button and dropdown menu
+   - Desktop (from 768px): menu links and icons
+   - Orange underline when hovering over a menu link
+   ==================================================================== */
+
+.site-header {
+  background-color: #2d527e;
+  border-bottom: 1px solid #fbf3e2;
+  padding: 12px 16px;
+  position: sticky; /* Keeps the header at the top while scrolling */
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between; /* Logo on the left, icons on the right */
+  align-items: center; /* Centers everything vertically */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* LEFT SIDE: LOGO & NAME */
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Space between the round logo and the text */
+  text-decoration: none;
+  color: #111111;
+}
+
+.logo-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%; /* Makes the image holder fully round */
+  overflow: hidden;
+  background-color: #fbf3e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #fbf3e2;
+}
+
+.logo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #fbf3e2;
+  font-family: Mouse Memoirs;
+  font-size: 1.5rem;
+}
+
+/* RIGHT SIDE: TOOL ICONS */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Space between the icons */
+}
+
+.icon-btn,
+.icon-link {
+  background: none;
+  border: none;
+  color: #fbf3e2;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+  text-decoration: none;
+}
+
+/* Hover effect on the icons */
+.icon-btn:hover,
+.icon-link:hover {
+  background-color: #fbf3e2;
+  color: #2d527e;
+}
+
+/* Hide the icons on mobile */
+.header-actions {
+  display: none;
+}
+
+/* Hamburger button in the top right corner */
+.hamburger-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 20px;
+  padding: 0;
+}
+
+.hamburger-btn .bar {
+  width: 100%;
+  height: 2.5px;
+  background-color: #fbf3e2;
+  border-radius: 2px;
+}
+/* Lets the header anchor the absolutely positioned menu */
+.site-header {
+  position: relative;
+}
+
+/* Hide the mobile menu by default */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* Placed directly below the header */
+  right: 16px;
+  left: auto;
+  width: 220px;
+  background-color: #fbf3e2;
+  border: 1px solid #fbf3e2;
+  border-radius: 12px;
+  border-bottom: 1px solid #fbf3e2;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  z-index: 99;
+  overflow: hidden;
+}
+
+/* The menu is shown when the .active class is added */
+.mobile-menu.active {
+  display: block;
+}
+
+/* Styling for the menu links */
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu li {
+  border-bottom: 1px solid #fbf3e2;
+}
+
+.mobile-menu a {
+  display: block;
+  padding: 16px 20px;
+  color: #333333;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.mobile-menu a:hover {
+  background-color: #fbf3e2;
+  color: #2d527e;
+}
+/* Hide the desktop links on mobile */
+.desktop-nav {
+  display: none;
+}
+/* Always hide the mobile menu on desktop */
+@media (min-width: 768px) {
+  .mobile-menu,
+  .mobile-menu.active {
+    display: none;
+  }
+  /* Show the desktop navigation with the links in a row */
+  .desktop-nav {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 32px;
   }
 
-  .grid_aboutEnd {
-    min-height: 100px;
+  .desktop-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px; /* Space between the menu links */
+    margin: 0;
+    padding: 0;
+  }
+
+  .desktop-nav a {
+    text-decoration: none;
+    color: #fbf3e2;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+  }
+
+  .desktop-nav a:hover {
+    text-decoration: underline 2px #ff9434;
+    text-underline-offset: 6px;
+  }
+}
+@media (min-width: 768px) {
+  /* Hide the hamburger menu on desktop */
+  .hamburger-btn {
+    display: none;
+  }
+
+  /* Show the icons again on desktop */
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
   }
 }
