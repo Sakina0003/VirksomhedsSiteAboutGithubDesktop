@@ -18,8 +18,76 @@
 </head>
 
 <body>
-    <header>
-        <!-- Navigation kommer her -->
+    <header class="site-header">
+        <div class="header-container">
+            <!-- VÄNSTER: LOGOTYP OCH VARUMÄRKESNAMN -->
+            <a href="index.html" class="logo-link" aria-label="Gå til forsiden">
+                <div class="logo-circle">
+                    <img src="Img/logo_img.png" alt="Os med kæledyr logo" />
+                </div>
+                <span class="brand-name">OS MED KAELEDYR</span>
+            </a>
+
+            <!-- MITTEN: DESKTOP-NAVIGERING (Syns bara på datorer) -->
+            <nav class="desktop-nav" aria-label="Hovednavigation">
+                <ul>
+                    <li><a href="index.html">Forside</a></li>
+                    <li><a href="produkside.html">Våres produkter</a></li>
+                    <li><a href="leasmere.html">Læs mere</a></li>
+                    <li><a href="About.html">Om os</a></li>
+                    <li><a href="kontakt.html">Kontakt os</a></li>
+                </ul>
+            </nav>
+
+            <!-- HÖGER SIDA: HAMBURGARMENY (MOBIL) & IKONER (DESKTOP) -->
+            <div class="header-right">
+                <!-- Hamburgarknapp (Syns bara på mobil) -->
+                <button class="hamburger-btn" aria-label="Åbn menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+
+                <!-- MOBILMENY MED LÄNKAR -->
+                <nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigation">
+                    <ul>
+                        <li><a href="index.html">Forside</a></li>
+                        <li><a href="produkside.html">Våres produkter</a></li>
+                        <li><a href="leasmere.html">Læs mere</a></li>
+                        <li><a href="About.html">Om os</a></li>
+                        <li><a href="kontakt.html">Kontakt os</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Ikoner (Syns bara på desktop) -->
+                <nav class="header-actions" aria-label="Brugermenu">
+                    <button class="icon-btn" aria-label="Søg på siden">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+
+                    <a href="#konto" class="icon-link" aria-label="Min konto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </a>
+
+                    <a href="#kurv" class="icon-link" aria-label="Indkøbskurv">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <path d="M16 10a4 4 0 0 1-8 0"></path>
+                        </svg>
+                    </a>
+                </nav>
+            </div>
+        </div>
     </header>
 
     <main>
