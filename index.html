@@ -97,6 +97,14 @@
     <footer>
 
     </footer>
+    <script>
+        const hamburgerBtn = document.querySelector(".hamburger-btn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        hamburgerBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("active");
+        });
+    </script>
 </body>
 
 </html>

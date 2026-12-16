@@ -1,4 +1,4 @@
-<header class="site-header">
+<body <header class="site-header">
     <div class="header-container">
         <!-- VÄNSTER: LOGOTYP OCH VARUMÄRKESNAMN -->
         <a href="index.html" class="logo-link" aria-label="Gå til forsiden">
@@ -68,4 +68,16 @@
             </nav>
         </div>
     </div>
-</header>
+    </header>
+    <main>
+
+    </main>
+    <script>
+        const hamburgerBtn = document.querySelector(".hamburger-btn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        hamburgerBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("active");
+        });
+    </script>
+</body>
