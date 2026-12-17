@@ -710,3 +710,76 @@ h1::after {
     gap: 12px;
   }
 }
+
+.site-footer {
+  background-color: #2d527e;
+  border-top: 3px solid #ff9434;
+  color: #fbf3e2;
+  padding: 1.5rem;
+}
+
+.site-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.site-footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #fbf3e2;
+  font-family: "Mouse Memoirs", sans-serif;
+  font-size: 1.5rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-footer__brand img {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #fbf3e2;
+  border-radius: 50%;
+  background-color: #fbf3e2;
+  object-fit: cover;
+}
+
+.site-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+}
+
+.site-footer__nav a {
+  color: #fbf3e2;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.site-footer__nav a:hover,
+.site-footer__nav a:focus-visible {
+  color: #ff9434;
+  text-decoration: underline 2px;
+  text-underline-offset: 5px;
+}
+
+.site-footer__copyright {
+  max-width: 1200px;
+  margin: 1.25rem auto 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(251, 243, 226, 0.35);
+  color: #fbf3e2;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .site-footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
