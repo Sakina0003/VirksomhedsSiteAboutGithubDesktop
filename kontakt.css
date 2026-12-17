@@ -1,0 +1,550 @@
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 25px auto 50px;
+}
+
+.søg {
+  box-shadow: none;
+}
+
+/* GRID LAYOUT */
+
+.kontakt-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+
+  width: 85%;
+  max-width: 1200px;
+  margin: 35px auto;
+}
+
+.grid_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  background-color: #91c4ff;
+  border-radius: 15px;
+}
+
+/* BILLEDE */
+
+.billede {
+  width: 100%;
+  height: 580px;
+  object-fit: cover;
+}
+
+.billede {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+/* OVERSKRIFT */
+
+.kontakt-os {
+  font-family: "MickyBonn", cursive;
+  font-size: 80px;
+  color: #c45027;
+  text-align: center;
+  line-height: 1;
+  margin-bottom: 18px;
+  white-space: normal;
+}
+
+/* FORMULAR */
+
+.kontakt-formular {
+  width: 100%;
+  min-width: 0;
+}
+
+form {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.field {
+  background: #dfe7ea;
+  border: 1px solid #cdd5d7;
+  border-radius: 10px;
+  padding: 7px 12px;
+  flex: 1;
+  min-width: 0;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: "Nunito", sans-serif;
+  font-size: 15px;
+  color: #482719;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #aeb5b7;
+  opacity: 1;
+}
+
+/* TELEFON */
+
+.phone-row {
+  display: flex;
+  gap: 8px;
+}
+
+.country {
+  width: 30%;
+  max-width: 275px;
+  background: #dfe7ea;
+  border: 1px solid #cdd5d7;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 16px;
+  color: #aeb5b7;
+  cursor: pointer;
+}
+
+.phone-field {
+  flex: 1;
+}
+
+/* BESKED */
+
+.message-field {
+  margin-bottom: 3px;
+  padding: 8px 12px;
+}
+
+.message-field textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.help-text {
+  font-size: 13px;
+  margin-top: 3px;
+  margin-bottom: 20px;
+}
+
+/* SEND KNAP */
+
+.button-container {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  width: 65%;
+  max-width: 720px;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #c45027;
+  color: #fff5e5;
+  font-family: "MickyBonn";
+  font-size: 28px;
+  cursor: pointer;
+
+  box-shadow:
+    0 5px 5px rgba(0, 0, 0, 0.25),
+    inset 0 4px 5px rgba(120, 40, 15, 0.35);
+
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #a94020;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* FORMULAR BESKEDER */
+
+.form-message {
+  display: none;
+  padding: 12px 16px;
+  margin-top: 15px;
+  border-radius: 10px;
+  font-size: 15px;
+  text-align: center;
+  font-weight: 600;
+  animation: fadeIn 0.3s ease;
+}
+
+/* FEJLBESKED */
+
+.form-message.error {
+  display: block;
+  background-color: #f7ded2;
+  border: 1px solid #c45027;
+  color: #a94020;
+}
+
+/* SUCCESBESKED */
+
+.form-message.success {
+  display: block;
+  background-color: #e2eadb;
+  border: 1px solid #829c70;
+  color: #49663c;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* FLERE MÅDER AT KONTAKTE OS */
+.contact-section .kontakt2-text {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.kontakt2-text {
+  margin-top: 10px;
+}
+
+.telefon,
+.mail,
+.lokation {
+  width: 165px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.telefon {
+  grid-column: 2;
+}
+
+.fleremåder {
+  font-size: 32px;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  padding: 16px;
+}
+
+/* ---------- FAQ ---------- */
+.faq {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.faq__billede {
+  height: 500px;
+  margin-left: 100px;
+  display: flex;
+  object-fit: cover;
+}
+
+.accordion__punkt {
+  border-bottom: 1px solid var(--linje);
+}
+.accordion__punkt:last-child {
+  border-bottom: 0;
+}
+
+.accordion__punkt h3 {
+  margin: 0;
+  font: inherit;
+}
+
+.accordion__knap {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  appearance: none;
+
+  font: inherit;
+  font-size: 1.05rem;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+
+.accordion__knap:hover,
+.accordion__knap:active,
+.accordion__knap:focus {
+  background: transparent;
+  box-shadow: none;
+  outline: none;
+}
+
+/* Tastaturfokus: kun en tynd streg under teksten, så det stadig er tilgængeligt */
+.accordion__knap:focus-visible {
+  outline: none;
+  text-underline-offset: 6px;
+}
+
+/* Plus-ikon der bliver til minus */
+.accordion__ikon {
+  position: relative;
+  flex: 0 0 18px;
+  height: 18px;
+}
+.accordion__ikon::before,
+.accordion__ikon::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+  top: 50%;
+  left: 50%;
+  transition: transform 0.25s ease;
+}
+.accordion__ikon::before {
+  width: 18px;
+  height: 1.5px;
+  transform: translate(-50%, -50%);
+}
+.accordion__ikon::after {
+  width: 1.5px;
+  height: 18px;
+  transform: translate(-50%, -50%);
+}
+
+.accordion__knap[aria-expanded="true"] .accordion__ikon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+/* Åbn/luk-animation */
+.accordion__svar {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+  background-color: #dfe7ea;
+  border-radius: 20px 20px 0 20px;
+}
+.accordion__svar.aaben {
+  grid-template-rows: 1fr;
+}
+
+.accordion__svar-indre {
+  overflow: hidden;
+}
+.accordion__svar-indre p {
+  margin: 0;
+  padding: 20px;
+  max-width: 60ch;
+}
+
+/* ---------- ANMELDELSER ---------- */
+.anmeldelser {
+  background-color: #ff9434;
+  padding: 3rem 1rem 3.5rem;
+  text-align: center;
+  border-radius: 15px;
+}
+.anmeldelser h2 {
+  margin-bottom: 1.5rem;
+}
+
+.anmeldelser__slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.anmeldelser__visning {
+  flex: 1;
+  min-height: 9rem;
+  display: grid;
+  align-items: center;
+}
+
+.anmeldelse {
+  grid-area: 1 / 1;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s;
+}
+.anmeldelse.aktiv {
+  opacity: 1;
+  visibility: visible;
+}
+
+.anmeldelse blockquote {
+  margin: 0 auto 1rem;
+  max-width: 60ch;
+  font-size: 1.15rem;
+  padding: 20px;
+  color: #fbf3e2;
+  line-height: 1.5;
+  background-color: #a94020;
+  border-radius: 20px 20px 20px 0;
+}
+
+.anmeldelser__pil {
+  flex: 0 0 auto;
+  box-shadow: none;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 3px solid #fbf3e2;
+  border-radius: 50%;
+  background: transparent;
+  color: #fbf3e2;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.anmeldelser__pil--forrige svg {
+  transform: scaleX(-1);
+}
+
+/* Hover og tastaturfokus: lyseblå fyld */
+.anmeldelser__pil:hover,
+.anmeldelser__pil:focus-visible {
+  background: #91c4ff;
+  border-color: #91c4ff;
+  outline: none;
+}
+
+/* ---------- MOBIL ---------- */
+@media (max-width: 800px) {
+  .faq {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding: 3rem 1.25rem;
+  }
+  .faq__billede {
+    display: none;
+    max-height: 260px;
+    height: 500px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 800px) {
+  .kontakt-grid {
+    grid-template-columns: 1fr;
+    width: 90%;
+    gap: 25px;
+  }
+
+  .billede {
+    height: 300px;
+  }
+
+  h1 {
+    font-size: 55px;
+  }
+}
+
+@media (max-width: 650px) {
+  .container {
+    width: 92%;
+    margin-top: 25px;
+  }
+
+  .row:not(.phone-row) {
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .field {
+    padding: 12px 18px;
+  }
+
+  .field label {
+    font-size: 18px;
+  }
+
+  .field input,
+  .field textarea {
+    font-size: 22px;
+  }
+
+  .phone-row {
+    flex-direction: row;
+  }
+
+  .country {
+    width: 34%;
+    padding: 12px 8px;
+    font-size: 20px;
+  }
+
+  .message-field textarea {
+    height: 150px;
+  }
+
+  .help-text {
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+
+  button {
+    width: 85%;
+    padding: 18px;
+    font-size: 35px;
+  }
+}
+
+@media (max-width: 500px) {
+  h1 {
+    font-size: 43px;
+  }
+
+  .billede {
+    height: 250px;
+  }
+}
