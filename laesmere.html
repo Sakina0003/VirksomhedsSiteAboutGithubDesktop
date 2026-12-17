@@ -3,22 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Verksamhet Os Med Kearledyr</title>
+  <title>Læs mere | Os med kæledyr</title>
   <link rel="stylesheet" href="laesmere.css" />
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Mouse+Memoirs&display=swap" rel="stylesheet" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
-    rel="stylesheet" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:opsz,wght,SOFT,WONK@9..144,700,50,1&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Mouse+Memoirs&family=Nunito:wght@400;500;800&display=swap"
     rel="stylesheet">
 </head>
 
@@ -103,12 +94,14 @@
       <h2>Guides, råd og fakta til dine kæledyr</h2>
       <p>Her finder du ekspertråd, plejeguides og svar på hyppige spørgsmål om hunde, katte, smådyr og mere.</p>
 
-      <form class="search-box" action="#" method="GET">
+      <form class="search-box" id="search-form" role="search">
         <label for="search-input">Søg efter emne eller kæledyr...</label>
         <div class="search-group">
-          <input type="search" id="search-input" placeholder="hvalp, foderallergi, flåter, klipning af kløer..." />
+          <input type="search" id="search-input" name="q"
+            placeholder="hvalp, foderallergi, flåter, klipning af kløer..." required />
           <button type="submit" aria-label="Søg">🔍</button>
         </div>
+        <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
       </form>
     </section>
 
@@ -292,9 +285,55 @@
   <script>
     const hamburgerBtn = document.querySelector(".hamburger-btn");
     const mobileMenu = document.getElementById("mobileMenu");
+    const searchForm = document.getElementById("search-form");
+    const searchInput = document.getElementById("search-input");
+    const searchStatus = document.getElementById("search-status");
+    let highlightedResult;
+    let highlightTimeout;
 
     hamburgerBtn.addEventListener("click", () => {
       mobileMenu.classList.toggle("active");
+    });
+
+    searchForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const query = searchInput.value
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLocaleLowerCase("da-DK")
+        .trim();
+      const terms = query.split(/\s+/).filter(Boolean);
+      const results = [...document.querySelectorAll(".article-card, .wellness-card, .faq-item")];
+      const result = results.find((item) => {
+        const text = item.textContent
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .toLocaleLowerCase("da-DK");
+        return terms.every((term) => text.includes(term));
+      });
+
+      if (highlightedResult) {
+        highlightedResult.classList.remove("search-result-highlight");
+        clearTimeout(highlightTimeout);
+      }
+
+      if (!result) {
+        searchStatus.textContent = `Ingen resultater for "${searchInput.value.trim()}".`;
+        return;
+      }
+
+      searchStatus.textContent = `Fandt: ${result.querySelector("h3, summary")?.textContent.trim() ?? "resultat"}.`;
+      if (result.matches(".faq-item")) {
+        result.open = true;
+      }
+
+      result.classList.add("search-result-highlight");
+      highlightedResult = result;
+      result.scrollIntoView({ behavior: "smooth", block: "center" });
+      highlightTimeout = setTimeout(() => {
+        result.classList.remove("search-result-highlight");
+      }, 2400);
     });
   </script>
 </body>
