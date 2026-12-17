@@ -459,6 +459,64 @@ a {
   border: 2px solid #fff;
 }
 
+.contact-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin: 2rem 1.5rem;
+  padding: 2rem;
+  border: 3px solid #411708;
+  border-top: 6px solid #ff9434;
+  border-radius: 20px;
+  background: #91c4ff;
+  color: #411708;
+}
+
+.contact-cta__text h2 {
+  margin-bottom: 0.5rem;
+  color: #2d527e;
+  font-family: "Mouse Memoirs", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.contact-cta__text p {
+  color: #411708;
+  font-size: 1.1rem;
+}
+
+.contact-cta__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  border: 2px solid #411708;
+  border-radius: 999px;
+  background: #bf522a;
+  color: #fff;
+  font-family: "Mouse Memoirs", sans-serif;
+  font-size: 1.25rem;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.contact-cta__button:hover,
+.contact-cta__button:focus-visible {
+  background: #cc6033;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 0 #411708;
+}
+
+.contact-cta__button:focus-visible {
+  outline: 3px solid #ff9434;
+  outline-offset: 3px;
+}
+
 @media (max-width: 768px) {
   .hero_text h1 {
     font-size: 2.5rem;
@@ -468,6 +526,13 @@ a {
     width: 32px;
     height: 2px;
     margin: 0.5rem 0;
+  }
+
+  .contact-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 1.5rem;
+    padding: 1.5rem;
   }
 }
 /*Desktop*/
@@ -509,6 +574,9 @@ a {
     p {
       font-size: 1.2rem;
     }
+  }
+  .contact-cta__text h2 {
+    font-size: 3.5rem;
   }
   .information img {
     width: 200px;
