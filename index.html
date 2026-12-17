@@ -1,107 +1,237 @@
+HTML
+
 <!DOCTYPE html>
 <html lang="da">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>Forside</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caacupe+One&family=Changa+One:ital@0;1&family=Mouse+Memoirs&display=swap"
+        rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mouse+Memoirs&display=swap"
         rel="stylesheet">
-
-    <title>Forside</title>
-
-    <link rel="stylesheet" href="./style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:opsz,wght,SOFT,WONK@9..144,700,50,1&display=swap"
-        rel="stylesheet">
 </head>
 
 <body>
-    <header class="site-header">
-        <div class="header-container">
-            <!-- VÄNSTER: LOGOTYP OCH VARUMÄRKESNAMN -->
-            <a href="index.html" class="logo-link" aria-label="Gå til forsiden">
-                <div class="logo-circle">
-                    <img src="Img/logo_img.png" alt="Os med kæledyr logo" />
-                </div>
-                <span class="brand-name">OS MED KAELEDYR</span>
-            </a>
 
-            <!-- MITTEN: DESKTOP-NAVIGERING (Syns bara på datorer) -->
-            <nav class="desktop-nav" aria-label="Hovednavigation">
-                <ul>
-                    <li><a href="index.html">Forside</a></li>
-                    <li><a href="produkside.html">Våres produkter</a></li>
-                    <li><a href="laesmere.html">Læs mere</a></li>
-                    <li><a href="About.html">Om os</a></li>
-                    <li><a href="kontakt.html">Kontakt os</a></li>
-                </ul>
-            </nav>
+    <main>
 
-            <!-- HÖGER SIDA: HAMBURGARMENY (MOBIL) & IKONER (DESKTOP) -->
-            <div class="header-right">
-                <!-- Hamburgarknapp (Syns bara på mobil) -->
-                <button class="hamburger-btn" aria-label="Åbn menu">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </button>
-
-                <!-- MOBILMENY MED LÄNKAR -->
-                <nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigation">
+        <header class="site-header">
+            <div class="header-container">
+                <!-- VÄNSTER: LOGOTYP OCH VARUMÄRKESNAMN -->
+                <a href="index.html" class="logo-link" aria-label="Gå til forsiden">
+                    <div class="logo-circle">
+                        <img src="Img/logo_img.png" alt="Os med kæledyr logo" />
+                    </div>
+                    <span class="brand-name">OS MED KAELEDYR</span>
+                </a>
+                <nav class="desktop-nav" aria-label="Hovednavigation">
                     <ul>
                         <li><a href="index.html">Forside</a></li>
                         <li><a href="produkside.html">Våres produkter</a></li>
-                        <li><a href="laesmere.html">Læs mere</a></li>
+                        <li><a href="leasmere.html">Læs mere</a></li>
                         <li><a href="About.html">Om os</a></li>
                         <li><a href="kontakt.html">Kontakt os</a></li>
                     </ul>
                 </nav>
-
-                <!-- Ikoner (Syns bara på desktop) -->
-                <nav class="header-actions" aria-label="Brugermenu">
-                    <button class="icon-btn" aria-label="Søg på siden">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="11" cy="11" r="8"></circle>
-                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                        </svg>
+                <div class="header-right">
+                    <!-- Hamburgarknapp (Syns bara på mobil) -->
+                    <button class="hamburger-btn" aria-label="Åbn menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
                     </button>
-
-                    <a href="#konto" class="icon-link" aria-label="Min konto">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                            <circle cx="12" cy="7" r="4"></circle>
-                        </svg>
-                    </a>
-
-                    <a href="#kurv" class="icon-link" aria-label="Indkøbskurv">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-                            <line x1="3" y1="6" x2="21" y2="6"></line>
-                            <path d="M16 10a4 4 0 0 1-8 0"></path>
-                        </svg>
-                    </a>
-                </nav>
+                    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigation">
+                        <ul>
+                            <li><a href="index.html">Forside</a></li>
+                            <li><a href="produkside.html">Våres produkter</a></li>
+                            <li><a href="leasmere.html">Læs mere</a></li>
+                            <li><a href="About.html">Om os</a></li>
+                            <li><a href="kontakt.html">Kontakt os</a></li>
+                        </ul>
+                    </nav>
+                    <nav class="header-actions" aria-label="Brugermenu">
+                        <button class="icon-btn" aria-label="Søg på siden">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </button>
+                        <a href="#konto" class="icon-link" aria-label="Min konto">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </a>
+                        <a href="#kurv" class="icon-link" aria-label="Indkøbskurv">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                        </a>
+                    </nav>
+                </div>
             </div>
-        </div>
-    </header>
+        </header>
 
-    <main>
+
+        <section class="hero">
+            <video class="hero_video" autoplay muted loop playsinline poster="img/hero-poster.jpg">
+                <source src="video/hero.webm" type="video/webm">
+                <source src="./videos/forside_video.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero_text">
+                <h1>Vi elsker dem <span>store og små</span></h1>
+                <p>Foder, legetøj og pleje til hunde, katte, smådyr, fugle og fisk. Find det hele her, eller kom forbi
+                    butikken.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="hvem_skal_forkæles">
+
+            <h2>Hvem skal forkæles?</h2>
+            <p class="vælg_dit_dyr">Vælg dit kæledyr og find det, de har brug for.</p>
+
+            <ul class="liste_af_dyr">
+                <li><a href="produktside.html" class="category-card">
+                        <img src="./icons/Hunde_icon.webp" alt="Hund">
+                        <span>Hunde</span>
+                    </a></li>
+                <li><a href="produktside.html" class="category-card">
+                        <img src="./icons/Katte_icon.webp" alt="Kat">
+                        <span>Katte</span>
+                    </a></li>
+                <li><a href="produktside.html" class="category-card">
+                        <img src="./icons/Fugle_icon.webp" alt="Fugl">
+                        <span>Fugle</span>
+                    </a></li>
+                <li><a href="produktside.html" class="category-card">
+                        <img src="./icons/fiske_icon.webp" alt="Fisk">
+                        <span>Fisk</span>
+                    </a></li>
+            </ul>
+
+        </section>
+
+
+        <section class="ugens_tilbud">
+
+            <div class="section_overskrift">
+                <div>
+                    <h2>Ugens tilbud</h2>
+                    <p class="section_tekst">Fire favoritter til nedsat pris.</p>
+                </div>
+                <a href="#" class="link_pil">Se alle tilbud →</a>
+            </div>
+
+            <div class="produkter">
+                <div class="tilbudskort">
+                    <div class="tilbudsbillede">
+                        <span class="tilbudsskilt">30% Rabat</span>
+                        <img class="transportkasse" src="./vare_imgs/transportkasse_til_fugle.webp"
+                            alt="Transportkasse til fugle">
+                    </div>
+                    <div class="tilbudstekst">
+                        <h3>Transportkasse</h3>
+                        <p>En sikker og komfortabel transportkasse, der gør det nemt at transportere fugle.</p>
+                        <div class="priser">
+                            <span>199kr</span>
+                            <button class="kob_nu">Køb nu →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tilbudskort">
+                    <div class="tilbudsbillede">
+                        <span class="tilbudsskilt">15% Rabat</span>
+                        <img class="hundemad" src="./vare_imgs/hunde_mad.webp" alt="Hundemad">
+                    </div>
+                    <div class="tilbudstekst">
+                        <h3>Hundemad</h3>
+                        <p>Nærende og velsmagende hundemad, der giver din hund den energi, den har brug for.</p>
+                        <div class="priser">
+                            <span>275kr</span>
+                            <button class="kob_nu">Køb nu →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tilbudskort">
+                    <div class="tilbudsbillede">
+                        <span class="tilbudsskilt">20% Rabat</span>
+                        <img class="kattelem" src="./vare_imgs/kattelem.webp" alt="Kattelem">
+                    </div>
+                    <div class="tilbudstekst">
+                        <h3>Kattelem</h3>
+                        <p>En praktisk kattelem, der giver din kat fri adgang ind og ud af hjemmet.</p>
+                        <div class="priser">
+                            <span>188kr</span>
+                            <button class="kob_nu">Køb nu →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tilbudskort">
+                    <div class="tilbudsbillede">
+                        <span class="tilbudsskilt">10% Rabat</span>
+                        <img class="hempbed" src="./vare_imgs/hempbed.webp" alt="Hempbed">
+                    </div>
+                    <div class="tilbudstekst">
+                        <h3>Hempbed</h3>
+                        <p>Blødt og naturligt hampstrøelse, der giver kaniner og gnavere et behageligt underlag.</p>
+                        <div class="priser">
+                            <span>145kr</span>
+                            <button class="kob_nu">Køb nu →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="praktiske_links">
+
+            <div class="om_os">
+                <div class="om_os_tekst">
+                    <h2>Om os</h2>
+                    <p>Mød butikken, og læs om hvorfor kæledyr betyder alt for os.</p>
+                    <a href="aboutus.html">Læs mere →</a>
+                </div>
+                <img src="./kamerabilleder/P1210067.JPG" alt="Firben">
+            </div>
+
+            <div class="information" </div>
+                <div class="information_tekst">
+                    <h2>Information</h2>
+                    <p>Gode råd om pasning og fodring, så dit dyr trives.</p>
+                    <a href="infoside.html">Læs mere →</a>
+                </div>
+                <img src="./kamerabilleder/IMG_6184.JPG" alt="Kat">
+
+        </section>
 
     </main>
 
-    <footer>
-
-    </footer>
     <script>
         const hamburgerBtn = document.querySelector(".hamburger-btn");
         const mobileMenu = document.getElementById("mobileMenu");
@@ -110,6 +240,7 @@
             mobileMenu.classList.toggle("active");
         });
     </script>
+
 </body>
 
 </html>

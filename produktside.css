@@ -6,6 +6,11 @@ html {
   scroll-behavior: smooth;
 }
 
+main {
+  max-width: 1248px;
+  margin-inline: auto;
+}
+
 .sektion {
   width: 100%;
   background-color: #2d527e;
