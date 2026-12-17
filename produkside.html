@@ -4,321 +4,418 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Mouse+Memoirs&family=Nunito:wght@400;500;800&display=swap"
+        rel="stylesheet">
+    <title>Produktside</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="produktside.css">
-    <title>Produktside</title>
 </head>
-<h1>Produkter</h1>
-<h2>Vi elsker dyr og ønsker at give dem det bedste. Derfor har vi samlet et stort udvalg af produkter til dine kæledyr,
-    uanset om du har kat, hund, fugl eller fisk. Hos os finder du alt fra næringsrigt foder og sjovt legetøj til
-    hyggelige
-    sovepladser og praktisk tilbehør, så du kan give dit kæledyr en tryg, sund og glad hverdag.</h2>
 
-
-<section class="sektion">
-    <details class="dropdown">
-
-        <summary class="rad">
-            <img class="ikon" src="./Img/kattikon.png" alt="Billede af en kat">
-
-            <h2>Kat</h2>
-
-            <span class="knapp">
-                Find produkter <span class="pil">▾</span>
-            </span>
-        </summary>
-
-
-
-        <div class="dropdown-content">
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/kat_mad.webp" alt="Billede af foder til kat">
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <!-- VÄNSTER: LOGOTYP OCH VARUMÄRKESNAMN -->
+            <a href="index.html" class="logo-link" aria-label="Gå til forsiden">
+                <div class="logo-circle">
+                    <img src="Img/logo_img.png" alt="Os med kæledyr logo" />
                 </div>
-                <div class="tilbudstekst">
-                    <h3>Kattefoder</h3>
-                    <p>
-                        Udforsk vores udvalg af lækkert kattefoder med forskellige smagsvarianter, der passer til din
-                        kats alder, appetit og
-                        behov.
-                    </p>
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
+                <span class="brand-name">OS MED KAELEDYR</span>
+            </a>
 
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/kat_lejetøj.webp" alt="Billede af lejetøj til katte">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Kattelejetøj</h3>
-                    <p>Lad din kat udforske sine naturlige jagtinstinkter med underholdende legetøj, der vækker dens
-                        nysgerrighed og lyst til
-                        at lege.</p>
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
+            <!-- MITTEN: DESKTOP-NAVIGERING (Syns bara på datorer) -->
+            <nav class="desktop-nav" aria-label="Hovednavigation">
+                <ul>
+                    <li><a href="index.html">Forside</a></li>
+                    <li><a href="produkside.html">Våres produkter</a></li>
+                    <li><a href="laesmere.html">Læs mere</a></li>
+                    <li><a href="About.html">Om os</a></li>
+                    <li><a href="kontakt.html">Kontakt os</a></li>
+                </ul>
+            </nav>
 
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/kat_seng.webp" alt="Billede af en seng til en kat">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Kattesenge</h3>
-                    <p>Efter en dag med leg og eventyr fortjener din kat et blødt og hyggeligt sted at hvile sig.</p>
+            <!-- HÖGER SIDA: HAMBURGARMENY (MOBIL) & IKONER (DESKTOP) -->
+            <div class="header-right">
+                <!-- Hamburgarknapp (Syns bara på mobil) -->
+                <button class="hamburger-btn" aria-label="Åbn menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
 
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
+                <!-- MOBILMENY MED LÄNKAR -->
+                <nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigation">
+                    <ul>
+                        <li><a href="index.html">Forside</a></li>
+                        <li><a href="produkside.html">Våres produkter</a></li>
+                        <li><a href="laesmere.html">Læs mere</a></li>
+                        <li><a href="About.html">Om os</a></li>
+                        <li><a href="kontakt.html">Kontakt os</a></li>
+                    </ul>
+                </nav>
 
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/kattikon.png" alt="Billede af en seng til en kat">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Flere katteprodukter</h3>
-                    <p>
-                        Gå på opdagelse i vores store udvalg af katteprodukter, og find alt fra praktisk tilbehør til
-                        små overraskelser til din
-                        kat.</p>
+                <!-- Ikoner (Syns bara på desktop) -->
+                <nav class="header-actions" aria-label="Brugermenu">
+                    <button class="icon-btn" aria-label="Søg på siden">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
 
-                    <button class="køb_nu_produkt">Alle produkter →</button>
-                </div>
-            </div>
+                    <a href="#konto" class="icon-link" aria-label="Min konto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </a>
 
-    </details>
-</section>
-<section class="sektion">
-    <details class="dropdown">
-
-        <summary class="rad">
-            <img class="ikon" src="./Img/hunikon.png" alt="Billede af en hund">
-
-            <h2>Hund</h2>
-
-            <span class="knapp">
-                Find produkter <span class="pil">▾</span>
-            </span>
-        </summary>
-
-        <div class="dropdown-content">
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/hund_schampoo.webp" alt="Billede af schampoo til hund">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Schampoo</h3>
-                    <p>
-                        Plej din hunds pels med skånsomme produkter, der gør pelsen blød, ren og velduftende efter hvert
-                        bad.
-                    </p>
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/hund_lejetoj.webp" alt="Billede af lejetøj til hund">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Hundelejetøj</h3>
-                    <p>Gør hverdagen sjovere for din hund med spændende legetøj, der stimulerer dens sanser og opfordrer
-                        til aktivitet.</p>
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/hund_foder.webp" alt="Billede af foder til hund">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Hundefoder</h3>
-                    <p>Giv din hund en god start på dagen med velsmagende foder, der understøtter dens sundhed og
-                        energibehov.</p>
-
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/hunikon.png" alt="Billede af en hund">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Flere hundeprodukter</h3>
-                    <p>
-                        Udforsk vores øvrige hundeprodukter, og find spændende tilbehør til både gåture, træning og
-                        hyggelige stunder med din
-                        hund.</p>
-
-                    <button class="køb_nu_produkt">Alle produkter →</button>
-                </div>
+                    <a href="#kurv" class="icon-link" aria-label="Indkøbskurv">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <path d="M16 10a4 4 0 0 1-8 0"></path>
+                        </svg>
+                    </a>
+                </nav>
             </div>
         </div>
+    </header>
+    <main>
+        <h1>Produkter</h1>
+        <h2>Vi elsker dyr og ønsker at give dem det bedste. Derfor har vi samlet et stort udvalg af produkter til dine
+            kæledyr,
+            uanset om du har kat, hund, fugl eller fisk. Hos os finder du alt fra næringsrigt foder og sjovt legetøj til
+            hyggelige
+            sovepladser og praktisk tilbehør, så du kan give dit kæledyr en tryg, sund og glad hverdag.</h2>
 
-    </details>
-</section>
-<section class="sektion">
-    <details class="dropdown">
 
-        <summary class="rad">
-            <img class="ikon" src="./Img/fuglikon.png" alt="Billede af en fugl">
+        <section class="sektion">
+            <details class="dropdown">
 
-            <h2>Fugl</h2>
+                <summary class="rad">
+                    <img class="ikon" src="./Img/kattikon.png" alt="Billede af en kat">
 
-            <span class="knapp">
-                Find produkter <span class="pil">▾</span>
-            </span>
-        </summary>
-        <div class="dropdown-content">
+                    <h2>Kat</h2>
 
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/fuglprodukt3.webp" alt="Billede af lys">
+                    <span class="knapp">
+                        Find produkter <span class="pil">▾</span>
+                    </span>
+                </summary>
+
+
+
+                <div class="dropdown-content">
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/kat_mad.webp" alt="Billede af foder til kat">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Kattefoder</h3>
+                            <p>
+                                Udforsk vores udvalg af lækkert kattefoder med forskellige smagsvarianter, der passer
+                                til din
+                                kats alder, appetit og
+                                behov.
+                            </p>
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/kat_lejetøj.webp" alt="Billede af lejetøj til katte">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Kattelejetøj</h3>
+                            <p>Lad din kat udforske sine naturlige jagtinstinkter med underholdende legetøj, der vækker
+                                dens
+                                nysgerrighed og lyst til
+                                at lege.</p>
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/kat_seng.webp" alt="Billede af en seng til en kat">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Kattesenge</h3>
+                            <p>Efter en dag med leg og eventyr fortjener din kat et blødt og hyggeligt sted at hvile
+                                sig.</p>
+
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/kattikon.png" alt="Billede af en seng til en kat">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Flere katteprodukter</h3>
+                            <p>
+                                Gå på opdagelse i vores store udvalg af katteprodukter, og find alt fra praktisk
+                                tilbehør til
+                                små overraskelser til din
+                                kat.</p>
+
+                            <button class="køb_nu_produkt">Alle produkter →</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="tilbudstekst">
-                    <h3>Fuglefoder</h3>
-                    <p>
-                        Forkæl din fugl med velsmagende og næringsrigt foder, der giver den energi og de nødvendige
-                        næringsstoffer til
-                        hverdagen.
-                    </p>
-                    <button class="køb_nu_produkt">Find mere →</button>
+
+            </details>
+        </section>
+        <section class="sektion">
+            <details class="dropdown">
+
+                <summary class="rad">
+                    <img class="ikon" src="./Img/hunikon.png" alt="Billede af en hund">
+
+                    <h2>Hund</h2>
+
+                    <span class="knapp">
+                        Find produkter <span class="pil">▾</span>
+                    </span>
+                </summary>
+
+                <div class="dropdown-content">
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/hund_schampoo.webp" alt="Billede af schampoo til hund">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Schampoo</h3>
+                            <p>
+                                Plej din hunds pels med skånsomme produkter, der gør pelsen blød, ren og velduftende
+                                efter hvert
+                                bad.
+                            </p>
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/hund_lejetoj.webp" alt="Billede af lejetøj til hund">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Hundelejetøj</h3>
+                            <p>Gør hverdagen sjovere for din hund med spændende legetøj, der stimulerer dens sanser og
+                                opfordrer
+                                til aktivitet.</p>
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/hund_foder.webp" alt="Billede af foder til hund">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Hundefoder</h3>
+                            <p>Giv din hund en god start på dagen med velsmagende foder, der understøtter dens sundhed
+                                og
+                                energibehov.</p>
+
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/hunikon.png" alt="Billede af en hund">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Flere hundeprodukter</h3>
+                            <p>
+                                Udforsk vores øvrige hundeprodukter, og find spændende tilbehør til både gåture, træning
+                                og
+                                hyggelige stunder med din
+                                hund.</p>
+
+                            <button class="køb_nu_produkt">Alle produkter →</button>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/fuglprodukt1.webp" alt="Billede gynge til fugle">
+            </details>
+        </section>
+        <section class="sektion">
+            <details class="dropdown">
+
+                <summary class="rad">
+                    <img class="ikon" src="./Img/fuglikon.png" alt="Billede af en fugl">
+
+                    <h2>Fugl</h2>
+
+                    <span class="knapp">
+                        Find produkter <span class="pil">▾</span>
+                    </span>
+                </summary>
+                <div class="dropdown-content">
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/fuglprodukt3.webp" alt="Billede af lys">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Fuglefoder</h3>
+                            <p>
+                                Forkæl din fugl med velsmagende og næringsrigt foder, der giver den energi og de
+                                nødvendige
+                                næringsstoffer til
+                                hverdagen.
+                            </p>
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/fuglprodukt1.webp" alt="Billede gynge til fugle">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Gynger</h3>
+                            <p>Gør fugleburet mere spændende med sjove gynger, der giver din fugl mulighed for at lege,
+                                bevæge
+                                sig og slappe af.</p>
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/fuglebur.webp" alt="Fuglbur">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Bure</h3>
+                            <p>Find det perfekte bur til din fugl blandt forskellige størrelser og designs, der passer
+                                til både
+                                din fugls behov og dit
+                                hjem.</p>
+
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/fuglikon.png" alt="Billede af fugl">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Flere fugleprodukter</h3>
+                            <p>
+                                Opdag endnu flere produkter til din fugl, lige fra praktisk udstyr til sjovt tilbehør,
+                                der
+                                beriger dens hverdag.</p>
+
+                            <button class="køb_nu_produkt">Alle produkter →</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="tilbudstekst">
-                    <h3>Gynger</h3>
-                    <p>Gør fugleburet mere spændende med sjove gynger, der giver din fugl mulighed for at lege, bevæge
-                        sig og slappe af.</p>
-                    <button class="køb_nu_produkt">Find mere →</button>
+
+            </details>
+        </section>
+        <section class="sektion">
+            <details class="dropdown">
+
+                <summary class="rad">
+                    <img class="ikon" src="./Img/fiskikon.png" alt="Billede af en fisk">
+
+                    <h2>Fisk</h2>
+
+                    <span class="knapp">
+                        Find produkter <span class="pil">▾</span>
+                    </span>
+                </summary>
+
+                <div class="dropdown-content">
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/fisk_lys.webp" alt="Billede af lys">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Belysning</h3>
+                            <p>Giv dit akvarium det rette lys, og skab en hyggelig atmosfære, hvor dine fisk og planter
+                                trives.
+                            </p>
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/fisk_dekoration.webp" alt="Billede af dekoration til akvarie">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Dekorationer og pynt</h3>
+                            <p>Her finder du et bredt udvalg af flotte dekorationer, der skaber et smukt og spændende
+                                miljø i
+                                dit akvarium.</p>
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/fiskprodukt3.webp" alt="Fiskefoder">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Fiskefoder</h3>
+                            <p>Her finder du et bredt udvalg af næringsrigt fiskefoder, der holder dine fisk sunde,
+                                aktive og
+                                glade.</p>
+
+                            <button class="køb_nu_produkt">Find mere →</button>
+                        </div>
+                    </div>
+
+
+                    <div class="tillbudskort_produkter">
+                        <div class="tilbudsbillede">
+                            <img src="./Img/fiskikon.png" alt="Billede af en fisk">
+                        </div>
+                        <div class="tilbudstekst">
+                            <h3>Flere fiskeprodukter</h3>
+                            <p>
+                                Find inspiration til dit akvarium blandt vores mange andre produkter, der hjælper dig
+                                med at
+                                skabe et velfungerende
+                                undervandsmiljø.</p>
+
+                            <button class="køb_nu_produkt">Alle produkter →</button>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/fuglebur.webp" alt="Fuglbur">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Bure</h3>
-                    <p>Find det perfekte bur til din fugl blandt forskellige størrelser og designs, der passer til både
-                        din fugls behov og dit
-                        hjem.</p>
-
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
-
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/fuglikon.png" alt="Billede af fugl">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Flere fugleprodukter</h3>
-                    <p>
-                        Opdag endnu flere produkter til din fugl, lige fra praktisk udstyr til sjovt tilbehør, der
-                        beriger dens hverdag.</p>
-
-                    <button class="køb_nu_produkt">Alle produkter →</button>
-                </div>
-            </div>
-        </div>
-
-    </details>
-</section>
-<section class="sektion">
-    <details class="dropdown">
-
-        <summary class="rad">
-            <img class="ikon" src="./Img/fiskikon.png" alt="Billede af en fisk">
-
-            <h2>Fisk</h2>
-
-            <span class="knapp">
-                Find produkter <span class="pil">▾</span>
-            </span>
-        </summary>
-
-        <div class="dropdown-content">
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/fisk_lys.webp" alt="Billede af lys">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Belysning</h3>
-                    <p>Giv dit akvarium det rette lys, og skab en hyggelig atmosfære, hvor dine fisk og planter trives.
-                    </p>
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/fisk_dekoration.webp" alt="Billede af dekoration til akvarie">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Dekorationer og pynt</h3>
-                    <p>Her finder du et bredt udvalg af flotte dekorationer, der skaber et smukt og spændende miljø i
-                        dit akvarium.</p>
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/fiskprodukt3.webp" alt="Fiskefoder">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Fiskefoder</h3>
-                    <p>Her finder du et bredt udvalg af næringsrigt fiskefoder, der holder dine fisk sunde, aktive og
-                        glade.</p>
-
-                    <button class="køb_nu_produkt">Find mere →</button>
-                </div>
-            </div>
-
-
-            <div class="tillbudskort_produkter">
-                <div class="tilbudsbillede">
-                    <img src="./Img/fiskikon.png" alt="Billede af en fisk">
-                </div>
-                <div class="tilbudstekst">
-                    <h3>Flere fiskeprodukter</h3>
-                    <p>
-                        Find inspiration til dit akvarium blandt vores mange andre produkter, der hjælper dig med at
-                        skabe et velfungerende
-                        undervandsmiljø.</p>
-
-                    <button class="køb_nu_produkt">Alle produkter →</button>
-                </div>
-            </div>
-        </div>
-
-    </details>
-</section>
-
-<script>
-    document.querySelectorAll(".dropdown").forEach(dropdown => {
-        dropdown.addEventListener("toggle", () => {
-            if (dropdown.open) {
-                setTimeout(() => {
-                    window.scrollTo({
-                        top: dropdown.getBoundingClientRect().top + window.scrollY + 230,
-                        behavior: "smooth"
-                    });
-                }, 500);
-            }
+            </details>
+        </section>
+    </main>
+    <script>
+        document.querySelectorAll(".dropdown").forEach(dropdown => {
+            dropdown.addEventListener("toggle", () => {
+                if (dropdown.open) {
+                    setTimeout(() => {
+                        window.scrollTo({
+                            top: dropdown.getBoundingClientRect().top + window.scrollY + 230,
+                            behavior: "smooth"
+                        });
+                    }, 500);
+                }
+            });
         });
-    });
-</script>
+    </script>
 
 </body>
 

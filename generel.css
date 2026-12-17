@@ -41,3 +41,227 @@ body {
 img {
   border-radius: 15px;
 }
+
+/* ====================================================================
+   10. HEADER & NAVIGATION
+   - Dark blue header with logo and brand name
+   - Mobile: hamburger button and dropdown menu
+   - Desktop (from 768px): menu links and icons
+   - Orange underline when hovering over a menu link
+   ==================================================================== */
+
+.site-header {
+  background-color: #2d527e;
+  border-bottom: 1px solid #fbf3e2;
+  padding: 12px 16px;
+  position: sticky; /* Keeps the header at the top while scrolling */
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between; /* Logo on the left, icons on the right */
+  align-items: center; /* Centers everything vertically */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* LEFT SIDE: LOGO & NAME */
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Space between the round logo and the text */
+  text-decoration: none;
+  color: #111111;
+}
+
+.logo-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%; /* Makes the image holder fully round */
+  overflow: hidden;
+  background-color: #fbf3e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #fbf3e2;
+}
+
+.logo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #fbf3e2;
+  font-family: Mouse Memoirs;
+  font-size: 1.5rem;
+}
+
+/* RIGHT SIDE: TOOL ICONS */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Space between the icons */
+}
+
+.icon-btn,
+.icon-link {
+  background: none;
+  border: none;
+  color: #fbf3e2;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+  text-decoration: none;
+}
+
+/* Hover effect on the icons */
+.icon-btn:hover,
+.icon-link:hover {
+  background-color: #fbf3e2;
+  color: #2d527e;
+}
+
+/* Hide the icons on mobile */
+.header-actions {
+  display: none;
+}
+
+/* Hamburger button in the top right corner */
+.hamburger-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 20px;
+  padding: 0;
+}
+
+.hamburger-btn .bar {
+  width: 100%;
+  height: 2.5px;
+  background-color: #fbf3e2;
+  border-radius: 2px;
+}
+/* Lets the header anchor the absolutely positioned menu */
+.site-header {
+  position: relative;
+}
+
+/* Hide the mobile menu by default */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* Placed directly below the header */
+  right: 16px;
+  left: auto;
+  width: 220px;
+  background-color: #fbf3e2;
+  border: 1px solid #fbf3e2;
+  border-radius: 12px;
+  border-bottom: 1px solid #fbf3e2;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  z-index: 99;
+  overflow: hidden;
+}
+
+/* The menu is shown when the .active class is added */
+.mobile-menu.active {
+  display: block;
+}
+
+/* Styling for the menu links */
+.mobile-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu li {
+  border-bottom: 1px solid #fbf3e2;
+}
+
+.mobile-menu a {
+  display: block;
+  padding: 16px 20px;
+  color: #333333;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.mobile-menu a:hover {
+  background-color: #fbf3e2;
+  color: #2d527e;
+}
+/* Hide the desktop links on mobile */
+.desktop-nav {
+  display: none;
+}
+/* Always hide the mobile menu on desktop */
+@media (min-width: 768px) {
+  .mobile-menu,
+  .mobile-menu.active {
+    display: none;
+  }
+  /* Show the desktop navigation with the links in a row */
+  .desktop-nav {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 32px;
+  }
+
+  .desktop-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px; /* Space between the menu links */
+    margin: 0;
+    padding: 0;
+  }
+
+  .desktop-nav a {
+    text-decoration: none;
+    color: #fbf3e2;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+  }
+
+  .desktop-nav a:hover {
+    text-decoration: underline 2px #ff9434;
+    text-underline-offset: 6px;
+  }
+}
+@media (min-width: 768px) {
+  /* Hide the hamburger menu on desktop */
+  .hamburger-btn {
+    display: none;
+  }
+
+  /* Show the icons again on desktop */
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
