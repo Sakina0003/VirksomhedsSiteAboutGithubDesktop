@@ -1,5 +1,3 @@
-HTML
-
 <!DOCTYPE html>
 <html lang="da">
 
@@ -7,24 +5,19 @@ HTML
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Forside</title>
-    <link rel="stylesheet" href="./index.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caacupe+One&family=Changa+One:ital@0;1&family=Mouse+Memoirs&display=swap"
-        rel="stylesheet">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mouse+Memoirs&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./index.css">
 </head>
 
 <body>
 
-    <main>
-
-        <header class="site-header">
+    <header class="site-header">
             <div class="header-container">
                 <!-- VÄNSTER: LOGOTYP OCH VARUMÄRKESNAMN -->
                 <a href="index.html" class="logo-link" aria-label="Gå til forsiden">
@@ -37,7 +30,7 @@ HTML
                     <ul>
                         <li><a href="index.html">Forside</a></li>
                         <li><a href="produkside.html">Våres produkter</a></li>
-                        <li><a href="leasmere.html">Læs mere</a></li>
+                        <li><a href="laesmere.html">Læs mere</a></li>
                         <li><a href="About.html">Om os</a></li>
                         <li><a href="kontakt.html">Kontakt os</a></li>
                     </ul>
@@ -53,7 +46,7 @@ HTML
                         <ul>
                             <li><a href="index.html">Forside</a></li>
                             <li><a href="produkside.html">Våres produkter</a></li>
-                            <li><a href="leasmere.html">Læs mere</a></li>
+                            <li><a href="laesmere.html">Læs mere</a></li>
                             <li><a href="About.html">Om os</a></li>
                             <li><a href="kontakt.html">Kontakt os</a></li>
                         </ul>
@@ -87,13 +80,13 @@ HTML
                     </nav>
                 </div>
             </div>
-        </header>
+    </header>
 
+    <main>
 
         <section class="hero">
-            <video class="hero_video" autoplay muted loop playsinline poster="img/hero-poster.jpg">
-                <source src="video/hero.webm" type="video/webm">
-                <source src="./videos/forside_video.mp4" type="video/mp4">
+            <video class="hero_video" autoplay muted loop playsinline poster="./Img/dog_img.jfif" aria-hidden="true">
+                <source src="./Img/forside_video.mp4" type="video/mp4">
             </video>
 
             <div class="hero_text">
@@ -112,20 +105,20 @@ HTML
             <p class="vælg_dit_dyr">Vælg dit kæledyr og find det, de har brug for.</p>
 
             <ul class="liste_af_dyr">
-                <li><a href="produktside.html" class="category-card">
-                        <img src="./icons/Hunde_icon.webp" alt="Hund">
+                <li><a href="produkside.html" class="category-card">
+                        <img src="./Img/dog icon img.png" alt="Hund">
                         <span>Hunde</span>
                     </a></li>
-                <li><a href="produktside.html" class="category-card">
-                        <img src="./icons/Katte_icon.webp" alt="Kat">
+                <li><a href="produkside.html" class="category-card">
+                        <img src="./Img/cat icon img.png" alt="Kat">
                         <span>Katte</span>
                     </a></li>
-                <li><a href="produktside.html" class="category-card">
-                        <img src="./icons/Fugle_icon.webp" alt="Fugl">
+                <li><a href="produkside.html" class="category-card">
+                        <img src="./Img/bird icon img.png" alt="Fugl">
                         <span>Fugle</span>
                     </a></li>
-                <li><a href="produktside.html" class="category-card">
-                        <img src="./icons/fiske_icon.webp" alt="Fisk">
+                <li><a href="produkside.html" class="category-card">
+                        <img src="./Img/fish icon img.png" alt="Fisk">
                         <span>Fisk</span>
                     </a></li>
             </ul>
@@ -137,70 +130,61 @@ HTML
 
             <div class="section_overskrift">
                 <div>
-                    <h2>Ugens tilbud</h2>
-                    <p class="section_tekst">Fire favoritter til nedsat pris.</p>
+                    <h2>Udvalgte produkter</h2>
+                    <p class="section_tekst">Se produkter til hunde, katte, fugle og fisk.</p>
                 </div>
-                <a href="#" class="link_pil">Se alle tilbud →</a>
+                <a href="produkside.html" class="link_pil">Se alle produkter →</a>
             </div>
 
             <div class="produkter">
                 <div class="tilbudskort">
                     <div class="tilbudsbillede">
-                        <span class="tilbudsskilt">30% Rabat</span>
-                        <img class="transportkasse" src="./vare_imgs/transportkasse_til_fugle.webp"
-                            alt="Transportkasse til fugle">
+                        <img src="./Img/kat_mad.webp" alt="Kattefoder">
                     </div>
                     <div class="tilbudstekst">
-                        <h3>Transportkasse</h3>
-                        <p>En sikker og komfortabel transportkasse, der gør det nemt at transportere fugle.</p>
+                        <h3>Kattefoder</h3>
+                        <p>Velsmagende foder med varianter, der passer til din kats alder, appetit og behov.</p>
                         <div class="priser">
-                            <span>199kr</span>
-                            <button class="kob_nu">Køb nu →</button>
+                            <a class="kob_nu" href="produkside.html#kattefoder">Se produkt →</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="tilbudskort">
                     <div class="tilbudsbillede">
-                        <span class="tilbudsskilt">15% Rabat</span>
-                        <img class="hundemad" src="./vare_imgs/hunde_mad.webp" alt="Hundemad">
+                        <img src="./Img/hund_foder.webp" alt="Hundefoder">
                     </div>
                     <div class="tilbudstekst">
-                        <h3>Hundemad</h3>
-                        <p>Nærende og velsmagende hundemad, der giver din hund den energi, den har brug for.</p>
+                        <h3>Hundefoder</h3>
+                        <p>Velsmagende foder, der understøtter din hunds sundhed og energibehov.</p>
                         <div class="priser">
-                            <span>275kr</span>
-                            <button class="kob_nu">Køb nu →</button>
+                            <a class="kob_nu" href="produkside.html#hundefoder">Se produkt →</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="tilbudskort">
                     <div class="tilbudsbillede">
-                        <span class="tilbudsskilt">20% Rabat</span>
-                        <img class="kattelem" src="./vare_imgs/kattelem.webp" alt="Kattelem">
+                        <img src="./Img/fuglebur.webp" alt="Fuglebur">
                     </div>
                     <div class="tilbudstekst">
-                        <h3>Kattelem</h3>
-                        <p>En praktisk kattelem, der giver din kat fri adgang ind og ud af hjemmet.</p>
+                        <h3>Fuglebure</h3>
+                        <p>Find et bur i en størrelse og udformning, der passer til din fugl og dit hjem.</p>
                         <div class="priser">
-                            <span>188kr</span>
-                            <button class="kob_nu">Køb nu →</button>
+                            <a class="kob_nu" href="produkside.html#fuglebure">Se produkt →</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="tilbudskort">
                     <div class="tilbudsbillede">
-                        <span class="tilbudsskilt">10% Rabat</span>
-                        <img class="hempbed" src="./vare_imgs/hempbed.webp" alt="Hempbed">
+                        <img src="./Img/fiskprodukt3.webp" alt="Fiskefoder">
                     </div>
                     <div class="tilbudstekst">
-                        <h3>Hempbed</h3>
-                        <p>Blødt og naturligt hampstrøelse, der giver kaniner og gnavere et behageligt underlag.</p>
+                        <h3>Fiskefoder</h3>
+                        <p>Næringsrigt foder, der hjælper med at holde dine fisk sunde, aktive og glade.</p>
                         <div class="priser">
-                            <span>145kr</span>
-                            <button class="kob_nu">Køb nu →</button>
+                            <a class="kob_nu" href="produkside.html#fiskefoder">Se produkt →</a>
                         </div>
                     </div>
                 </div>
@@ -215,24 +199,31 @@ HTML
                 <div class="om_os_tekst">
                     <h2>Om os</h2>
                     <p>Mød butikken, og læs om hvorfor kæledyr betyder alt for os.</p>
-                    <a href="aboutus.html">Læs mere →</a>
+                    <a href="About.html">Læs mere →</a>
                 </div>
-                <img src="./kamerabilleder/P1210067.JPG" alt="Firben">
+                <img src="./Img/krybdyr.JPG" alt="Firben">
             </div>
 
-            <div class="information" </div>
+            <div class="information">
                 <div class="information_tekst">
                     <h2>Information</h2>
                     <p>Gode råd om pasning og fodring, så dit dyr trives.</p>
-                    <a href="infoside.html">Læs mere →</a>
+                    <a href="laesmere.html">Læs mere →</a>
                 </div>
-                <img src="./kamerabilleder/IMG_6184.JPG" alt="Kat">
+                <img src="./Img/cat1_img.jfif" alt="Kat">
+            </div>
 
         </section>
 
     </main>
 
     <script>
+        const heroVideo = document.querySelector(".hero_video");
+        if (heroVideo) {
+            heroVideo.defaultPlaybackRate = 0.8;
+            heroVideo.playbackRate = 0.8;
+        }
+
         const hamburgerBtn = document.querySelector(".hamburger-btn");
         const mobileMenu = document.getElementById("mobileMenu");
 

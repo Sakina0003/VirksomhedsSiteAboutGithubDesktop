@@ -1,10 +1,63 @@
-.hero_text h1 {
-  font-family: "Mouse Memoirs", sans-serif;
-  font-size: 4.25rem;
-  font-weight: 400;
-  line-height: 1;
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+body {
+  background: #fbf3e2;
+  font-family: "DM Sans", sans-serif;
 }
 
+h1,
+h2,
+h3 {
+  font-family: "Mouse Memoirs", sans-serif;
+  font-weight: 400;
+}
+
+button,
+a {
+  font-family: inherit;
+}
+
+/* Hero*/
+.hero {
+  position: relative;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(36, 23, 14, 0.62) 0%,
+    rgba(36, 23, 14, 0.24) 58%,
+    rgba(36, 23, 14, 0.06) 100%
+  );
+}
+.hero_text {
+  position: relative;
+  top: 0.5px;
+  padding: 2rem;
+  z-index: 2;
+}
+.hero_text h1 {
+  font-size: 4.25rem;
+  color: white;
+  font-weight: 400;
+  line-height: 1;
+  text-shadow: 5px 5px 5px #411708;
+}
 .hero_text h1::after {
   content: "";
   display: block;
@@ -12,6 +65,398 @@
   height: 3px;
   margin: 1rem 0;
   background-color: #ff9434;
+}
+.hero_text h1 span {
+  color: #ff9434;
+  display: block;
+}
+.hero_text p {
+  max-width: none;
+  margin-inline: auto;
+  font-size: 1.25rem;
+  color: white;
+  text-shadow: 5px 5px 5px #411708;
+}
+.hero_video {
+  position: absolute;
+  inset: 0; /* top, right, bottom, left = 0*/
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fylder hele boksen uden at strække*/
+  filter: saturate(1.08) brightness(0.92);
+  z-index: 0;
+  border-top: 3px solid #ff9434;
+  border-bottom: 3px solid #ff9434;
+}
+/*Desktop*/
+@media (min-width: 900px) {
+  .hero {
+    min-height: 80vh;
+    max-height: 800px;
+  }
+  .hero_text p {
+    font-size: 2rem;
+  }
+}
+/* Vælg dit dyr*/
+.hvem_skal_forkæles {
+  padding: 1rem;
+}
+.hvem_skal_forkæles h2 {
+  font-size: 2.5rem;
+  color: #411708;
+}
+.vælg_dit_dyr {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #411708;
+}
+.section__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+.liste_af_dyr {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+  margin: 0.5rem;
+  list-style: none;
+  align-items: stretch;
+}
+.category-card {
+  background: #fff;
+  border: 3px solid #411708;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+  font-family: "Mouse Memoirs", sans-serif;
+  color: #411708;
+  font-weight: 400;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+.category-card:hover {
+  transform: translateY(-4px);
+}
+.category-card img {
+  width: 80px;
+  height: 80px;
+  background: #f0e2c0;
+  border-radius: 50%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+}
+/*Desktop*/
+@media (min-width: 800px) {
+  .liste_af_dyr {
+    gap: 30px;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    padding-bottom: 2rem;
+  }
+  .hvem_skal_forkæles {
+    h2 {
+      font-size: 4rem;
+      padding-left: 1.5rem;
+    }
+    .vælg_dit_dyr {
+      font-size: 1.5rem;
+      margin-left: 1.5rem;
+    }
+  }
+  .category-card img {
+    width: 200px;
+    height: 200px;
+  }
+  .category-card {
+    font-size: 3rem;
+  }
+}
+/* Ugens tilbud*/
+.section_overskrift {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  h2 {
+    font-size: 2.5rem;
+    margin-left: 0.5rem;
+    color: #411708;
+  }
+  .section_tekst {
+    font-size: 1rem;
+    margin-left: 0.5rem;
+    color: #411708;
+  }
+}
+.link_pil {
+  color: #bf522a;
+  font-weight: 700;
+  font-size: 1.3rem;
+  white-space: nowrap; /* linket brydes ikke over to linjer*/
+  margin: 0.5rem;
+  text-decoration: none;
+}
+.produkter {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin: 1.5rem;
+}
+.tilbudskort {
+  background: white;
+  border: 3px solid #411708;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  padding: 12px;
+  transition: transform 0.2s;
+}
+.tilbudskort:hover {
+  transform: translateY(-4px);
+}
+.tilbudsbillede {
+  position: relative;
+  background: white;
+  height: 180px;
+  width: 100%;
+  flex: 0 0 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tilbudsbillede img {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  object-fit: contain;
+}
+.tilbudsskilt {
+  display: block;
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: #467904;
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.4rem;
+  border-radius: 5px;
+}
+.tilbudstekst {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  h3 {
+    display: flex;
+    min-height: 2.5em;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+    font-family: "Mouse Memoirs", sans-serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    color: #bf522a;
+  }
+  p {
+    flex: 1;
+    margin: 0 0 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: left;
+  }
+  .priser {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto 1rem 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  .kob_nu {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #bf522a;
+    color: white;
+    text-decoration: none;
+    font-family: "Mouse Memoirs", sans-serif;
+    font-size: 1.25rem;
+    line-height: 1;
+    white-space: nowrap;
+    padding: 0.55rem 1rem;
+    min-height: 44px;
+    border-radius: 999px;
+    border: 2px solid #411708;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+    margin-inline: auto;
+  }
+  .kob_nu:hover,
+  .kob_nu:focus-visible {
+    background: #cc6033;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 0 #411708;
+  }
+  .kob_nu:focus-visible {
+    outline: 3px solid #ff9434;
+    outline-offset: 3px;
+  }
+}
+/*Desktop*/
+@media (min-width: 800px) {
+  .section_overskrift {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    h2 {
+      font-size: 4rem;
+      margin-left: 1.5rem;
+    }
+    .section_tekst {
+      font-size: 1.5rem;
+      margin-left: 1.5rem;
+    }
+    .link_pil {
+      font-size: 1.5rem;
+      padding-right: 2rem;
+    }
+  }
+  .produkter {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+  .tilbudstekst {
+    h3 {
+      font-size: 1.8rem;
+    }
+    .priser {
+      font-size: 1.5rem;
+    }
+    .kob_nu {
+      font-size: 1.5rem;
+    }
+  }
+  .tilbudsskilt {
+    font-size: 1.2rem;
+    top: 1rem;
+    right: 1rem;
+    padding: 10px;
+  }
+}
+/* Vigtige links*/
+.praktiske_links {
+  display: grid;
+  grid-template-columns: 1fr; /* mobil: stablet*/
+  gap: 1rem;
+  padding: 1.5rem;
+}
+.om_os {
+  display: flex;
+  background: #ff9434;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 150px;
+  padding: 1.25rem;
+  border: 3px solid #411708;
+  border-radius: 20px;
+  color: #fff;
+  overflow: hidden;
+}
+.om_os_tekst {
+  h2 {
+    font-size: 3rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+}
+.om_os img {
+  width: 40%;
+  max-width: 170px;
+  height: auto;
+  flex-shrink: 0;
+  height: 150px;
+  width: 200px;
+  border-radius: 20px;
+  border: 2px solid #fff;
+}
+.information {
+  display: flex;
+  background: #467904;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 150px;
+  padding: 1.25rem;
+  border: 3px solid #411708;
+  border-radius: 20px;
+  color: #fff;
+  overflow: hidden;
+}
+.information_tekst {
+  h2 {
+    font-size: 3rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+}
+.om_os_tekst a,
+.information_tekst a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #bf522a;
+  color: white;
+  font-family: "Mouse Memoirs", sans-serif;
+  font-size: 1.25rem;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  margin-top: 0.5rem;
+  padding: 0.55rem 1rem;
+  min-height: 44px;
+  border: 2px solid #411708;
+  border-radius: 999px;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+.om_os_tekst a:hover,
+.om_os_tekst a:focus-visible,
+.information_tekst a:hover,
+.information_tekst a:focus-visible {
+  background: #cc6033;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 0 #411708;
+}
+.om_os_tekst a:focus-visible,
+.information_tekst a:focus-visible {
+  outline: 3px solid #ff9434;
+  outline-offset: 3px;
+}
+.information img {
+  width: 40%;
+  max-width: 170px;
+  height: auto;
+  flex-shrink: 0;
+  height: 150px;
+  width: 200px;
+  border-radius: 20px;
+  border: 2px solid #fff;
 }
 
 @media (max-width: 768px) {
@@ -23,5 +468,53 @@
     width: 32px;
     height: 2px;
     margin: 0.5rem 0;
+  }
+}
+/*Desktop*/
+@media (min-width: 800px) {
+  .praktiske_links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-right: 2rem;
+    padding-left: 2rem;
+    gap: 1.5rem;
+  }
+  .om_os {
+    min-height: 200px;
+    padding: 1.5rem;
+  }
+  .om_os_tekst {
+    h2 {
+      font-size: 5rem;
+    }
+    p {
+      font-size: 1rem;
+    }
+  }
+  .om_os img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #fff;
+  }
+  .information {
+    min-height: 300px;
+    padding: 1.5rem;
+  }
+  .information_tekst {
+    h2 {
+      font-size: 5rem;
+    }
+    p {
+      font-size: 1.2rem;
+    }
+  }
+  .information img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #fff;
   }
 }

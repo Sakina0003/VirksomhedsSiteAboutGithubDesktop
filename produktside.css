@@ -35,14 +35,18 @@ main {
 }
 
 .rad h2 {
-  font-size: 80px;
-  color: #91c4ff;
+  font-size: 4rem;
+  color: #ff9434;
   border: 20px;
 }
 
 .knapp {
   background-color: #91c4ff;
-  color: white;
+  color: #411708;
+  font-family: "Mouse Memoirs", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.1;
   padding: 15px 25px;
   border-radius: 5px;
 }
@@ -193,10 +197,6 @@ main {
   object-fit: contain;
 }
 
-.køb_nu_produkt:hover {
-  transform: translateY(-4px);
-}
-
 .tilbudstekst {
   display: flex;
   flex: 1;
@@ -211,10 +211,11 @@ main {
   justify-content: center;
   margin-bottom: 0.5rem;
   font-family: "Mouse Memoirs", sans-serif;
-  font-size: 1.8rem;
+  font-size: 1.6rem;
   font-weight: 400;
   line-height: 1.2;
   text-align: center;
+  color: #bf522a;
 }
 
 .tilbudstekst p {
@@ -238,21 +239,35 @@ main {
 
 .tilbudstekst .køb_nu_produkt {
   text-align: center;
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: #bf522a;
   color: white;
   text-decoration: none;
-  padding: 5px;
-  width: 90px;
-  border-radius: 20px;
+  font-family: "Mouse Memoirs", sans-serif;
+  font-size: 1.25rem;
+  line-height: 1;
+  white-space: nowrap;
+  padding: 0.55rem 1rem;
+  min-height: 44px;
+  border-radius: 999px;
   border: 2px solid #411708;
-  font-size: 1rem;
   cursor: pointer;
   margin: auto auto 0;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
 }
 
-.tilbudstekst .køb_nu_produkt:hover {
-  transform: translateY(-4px);
+.tilbudstekst .køb_nu_produkt:hover,
+.tilbudstekst .køb_nu_produkt:focus-visible {
+  background: #cc6033;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 0 #411708;
+}
+
+.tilbudstekst .køb_nu_produkt:focus-visible {
+  outline: 3px solid #ff9434;
+  outline-offset: 3px;
 }
 @media (min-width: 900px) {
   .section_overskrift {
@@ -277,14 +292,13 @@ main {
     font-size: 1rem;
   }
   .tilbudstekst h3 {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
   .tilbudstekst .priser {
     font-size: 2rem;
   }
   .tilbudstekst .køb_nu_produkt {
-    font-size: 1.2rem;
-    width: 120px;
+    font-size: 1.5rem;
     text-align: center;
   }
   .tilbudsskilt {
@@ -308,7 +322,7 @@ main {
   }
 
   .rad h2 {
-    font-size: 30px;
+    font-size: 1.75rem;
   }
 
   .rad {

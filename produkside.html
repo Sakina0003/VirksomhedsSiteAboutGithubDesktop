@@ -119,7 +119,7 @@
 
                 <div class="dropdown-content">
 
-                    <div class="tillbudskort_produkter">
+                    <div class="tillbudskort_produkter" id="kattefoder">
                         <div class="tilbudsbillede">
                             <img src="./Img/kat_mad.webp" alt="Billede af foder til kat">
                         </div>
@@ -224,7 +224,7 @@
                         </div>
                     </div>
 
-                    <div class="tillbudskort_produkter">
+                    <div class="tillbudskort_produkter" id="hundefoder">
                         <div class="tilbudsbillede">
                             <img src="./Img/hund_foder.webp" alt="Billede af foder til hund">
                         </div>
@@ -299,7 +299,7 @@
                         </div>
                     </div>
 
-                    <div class="tillbudskort_produkter">
+                    <div class="tillbudskort_produkter" id="fuglebure">
                         <div class="tilbudsbillede">
                             <img src="./Img/fuglebur.webp" alt="Fuglbur">
                         </div>
@@ -374,7 +374,7 @@
                         </div>
                     </div>
 
-                    <div class="tillbudskort_produkter">
+                    <div class="tillbudskort_produkter" id="fiskefoder">
                         <div class="tilbudsbillede">
                             <img src="./Img/fiskprodukt3.webp" alt="Fiskefoder">
                         </div>
@@ -414,14 +414,29 @@
             dropdown.addEventListener("toggle", () => {
                 if (dropdown.open) {
                     setTimeout(() => {
+                        const target = document.getElementById(window.location.hash.slice(1));
+                        const scrollTarget = target && dropdown.contains(target) ? target : dropdown;
                         window.scrollTo({
-                            top: dropdown.getBoundingClientRect().top + window.scrollY + 230,
+                            top: scrollTarget.getBoundingClientRect().top + window.scrollY
+                                + (scrollTarget === dropdown ? 230 : -20),
                             behavior: "smooth"
                         });
                     }, 500);
                 }
             });
         });
+
+        const openLinkedProduct = () => {
+            const target = document.getElementById(window.location.hash.slice(1));
+            const dropdown = target?.closest(".dropdown");
+
+            if (dropdown instanceof HTMLDetailsElement) {
+                dropdown.open = true;
+            }
+        };
+
+        openLinkedProduct();
+        window.addEventListener("hashchange", openLinkedProduct);
     </script>
 
 </body>
