@@ -257,6 +257,16 @@ img {
   transition: background-color 0.2s, transform 0.2s;
 }
 
+.scroll-arrow--back {
+  right: auto;
+  left: 8px;
+}
+
+.scroll-arrow:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
 .scroll-arrow:hover {
   background: #cc6033;
   transform: translateY(-2px);

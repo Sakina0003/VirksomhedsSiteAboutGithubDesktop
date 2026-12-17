@@ -110,6 +110,7 @@
       <div class="section-header">
         <h2>Udvalgte guides & artikler til hunde</h2>
         <!-- Pil til at indikere at man kan scrolle til højre -->
+        <button class="scroll-arrow scroll-arrow--back" aria-label="Se forrige artikel" disabled>←</button>
         <button class="scroll-arrow" aria-label="Se næste artikel">➔</button>
       </div>
 
@@ -157,6 +158,7 @@
       <div class="section-header">
         <h2>Udvalgte guides & artikler til katte</h2>
         <!-- Pil til at indikere at man kan scrolle til højre -->
+        <button class="scroll-arrow scroll-arrow--back" aria-label="Se forrige artikel" disabled>←</button>
         <button class="scroll-arrow" aria-label="Se næste artikel">➔</button>
       </div>
 
@@ -201,6 +203,7 @@
       <div class="section-header">
         <h2>Sundhed & Pleje</h2>
         <!-- Pil til at indikere at man kan scrolle til højre på mobil -->
+        <button class="scroll-arrow scroll-arrow--back" aria-label="Se forrige kort" disabled>←</button>
         <button class="scroll-arrow" aria-label="Se næste kort">➔</button>
       </div>
 
@@ -310,6 +313,41 @@
 
     hamburgerBtn.addEventListener("click", () => {
       mobileMenu.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".articles-section, .wellness-section").forEach((section) => {
+      const slider = section?.querySelector(".article-slider, .wellness-slider");
+      const firstCard = slider?.querySelector(".article-card, .wellness-card");
+      const backArrow = section.querySelector(".scroll-arrow--back");
+      const nextArrow = section.querySelector(".scroll-arrow:not(.scroll-arrow--back)");
+
+      if (
+        !(slider instanceof HTMLElement)
+        || !(firstCard instanceof HTMLElement)
+        || !(backArrow instanceof HTMLButtonElement)
+        || !(nextArrow instanceof HTMLButtonElement)
+      ) {
+        return;
+      }
+
+      const scrollByCard = (direction) => {
+        const gap = Number.parseFloat(getComputedStyle(slider).columnGap) || 0;
+        slider.scrollBy({
+          left: direction * (firstCard.getBoundingClientRect().width + gap),
+          behavior: "smooth",
+        });
+      };
+
+      const updateArrowStates = () => {
+        const maxScroll = slider.scrollWidth - slider.clientWidth;
+        backArrow.disabled = slider.scrollLeft <= 1;
+        nextArrow.disabled = slider.scrollLeft >= maxScroll - 1;
+      };
+
+      backArrow.addEventListener("click", () => scrollByCard(-1));
+      nextArrow.addEventListener("click", () => scrollByCard(1));
+      slider.addEventListener("scroll", updateArrowStates, { passive: true });
+      updateArrowStates();
     });
 
     searchForm.addEventListener("submit", (event) => {
