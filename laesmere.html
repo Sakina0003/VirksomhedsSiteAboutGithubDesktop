@@ -1,281 +1,301 @@
 <html lang="da">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Verksamhet Os Med Kearledyr</title>
-    <link rel="stylesheet" href="laesmere.css" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Mouse+Memoirs&display=swap" rel="stylesheet" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verksamhet Os Med Kearledyr</title>
+  <link rel="stylesheet" href="laesmere.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mouse+Memoirs&display=swap" rel="stylesheet" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <!-- HEADER SEKTION -->
-    <header class="site-header">
-      <div class="header-container">
-        <!-- VÄNSTER: LOGOTYP OCH VARUMÄRKESNAMN -->
-        <a href="index.html" class="logo-link" aria-label="Gå til forsiden">
-          <div class="logo-circle">
-            <img src="Img/logo_img.png" alt="Os med kæledyr logo" />
-          </div>
-          <span class="brand-name">OS MED KAELEDYR</span>
-        </a>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+    rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:opsz,wght,SOFT,WONK@9..144,700,50,1&display=swap"
+    rel="stylesheet">
+</head>
 
-        <!-- MITTEN: DESKTOP-NAVIGERING (Syns bara på datorer) -->
-        <nav class="desktop-nav" aria-label="Hovednavigation">
+<body>
+  <!-- HEADER SEKTION -->
+  <header class="site-header">
+    <div class="header-container">
+      <!-- VÄNSTER: LOGOTYP OCH VARUMÄRKESNAMN -->
+      <a href="index.html" class="logo-link" aria-label="Gå til forsiden">
+        <div class="logo-circle">
+          <img src="Img/logo_img.png" alt="Os med kæledyr logo" />
+        </div>
+        <span class="brand-name">OS MED KAELEDYR</span>
+      </a>
+
+      <!-- MITTEN: DESKTOP-NAVIGERING (Syns bara på datorer) -->
+      <nav class="desktop-nav" aria-label="Hovednavigation">
+        <ul>
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="produkside.html">Våres produkter</a></li>
+          <li><a href="laesmere.html">Læs mere</a></li>
+          <li><a href="About.html">Om os</a></li>
+          <li><a href="kontakt.html">Kontakt os</a></li>
+        </ul>
+      </nav>
+
+      <!-- HÖGER SIDA: HAMBURGARMENY (MOBIL) & IKONER (DESKTOP) -->
+      <div class="header-right">
+        <!-- Hamburgarknapp (Syns bara på mobil) -->
+        <button class="hamburger-btn" aria-label="Åbn menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <!-- MOBILMENY MED LÄNKAR -->
+        <nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigation">
           <ul>
             <li><a href="index.html">Forside</a></li>
             <li><a href="produkside.html">Våres produkter</a></li>
-            <li><a href="leasmere.html">Læs mere</a></li>
+            <li><a href="laesmere.html">Læs mere</a></li>
             <li><a href="About.html">Om os</a></li>
             <li><a href="kontakt.html">Kontakt os</a></li>
           </ul>
         </nav>
 
-        <!-- HÖGER SIDA: HAMBURGARMENY (MOBIL) & IKONER (DESKTOP) -->
-        <div class="header-right">
-          <!-- Hamburgarknapp (Syns bara på mobil) -->
-          <button class="hamburger-btn" aria-label="Åbn menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+        <!-- Ikoner (Syns bara på desktop) -->
+        <nav class="header-actions" aria-label="Brugermenu">
+          <button class="icon-btn" aria-label="Søg på siden">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
           </button>
 
-          <!-- MOBILMENY MED LÄNKAR -->
-          <nav class="mobile-menu" id="mobileMenu" aria-label="Mobilnavigation">
-            <ul>
-              <li><a href="index.html">Forside</a></li>
-              <li><a href="produkside.html">Våres produkter</a></li>
-              <li><a href="leasmere.html">Læs mere</a></li>
-              <li><a href="About.html">Om os</a></li>
-              <li><a href="kontakt.html">Kontakt os</a></li>
-            </ul>
-          </nav>
+          <a href="#konto" class="icon-link" aria-label="Min konto">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </a>
 
-          <!-- Ikoner (Syns bara på desktop) -->
-          <nav class="header-actions" aria-label="Brugermenu">
-            <button class="icon-btn" aria-label="Søg på siden">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-            </button>
+          <a href="#kurv" class="icon-link" aria-label="Indkøbskurv">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
 
-            <a href="#konto" class="icon-link" aria-label="Min konto">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                <circle cx="12" cy="7" r="4"></circle>
-              </svg>
-            </a>
+  <main>
+    <section class="hero">
+      <h1>Læs mere om kæledyr</h1>
+      <h2>Guides, råd og fakta til dine kæledyr</h2>
+      <p>Her finder du ekspertråd, plejeguides og svar på hyppige spørgsmål om hunde, katte, smådyr og mere.</p>
 
-            <a href="#kurv" class="icon-link" aria-label="Indkøbskurv">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-                <line x1="3" y1="6" x2="21" y2="6"></line>
-                <path d="M16 10a4 4 0 0 1-8 0"></path>
-              </svg>
-            </a>
-          </nav>
+      <form class="search-box" action="#" method="GET">
+        <label for="search-input">Søg efter emne eller kæledyr...</label>
+        <div class="search-group">
+          <input type="search" id="search-input" placeholder="hvalp, foderallergi, flåter, klipning af kløer..." />
+          <button type="submit" aria-label="Søg">🔍</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="articles-section">
+      <div class="section-header">
+        <h2>Udvalgte guides & artikler til hunde</h2>
+        <!-- Pil til at indikere at man kan scrolle til højre -->
+        <button class="scroll-arrow" aria-label="Se næste artikel">➔</button>
+      </div>
+
+      <!-- Beholder til kortene der scrolles horisontalt -->
+      <div class="article-slider">
+        <!-- Kort 1 -->
+        <article class="article-card">
+          <img src="Img/dog_walk2_img.jfif" alt="Valp promenad" />
+
+          <div class="card-body">
+            <h3>Hvornår må hvalpen gå ud første gang?</h3>
+            <h4>Den komplette guide til den første gåtur</h4>
+            <p>Lær alt om, hvornår hvalpen er klar til sin første tur ud i verden, og hvad du skal være opmærksom på.
+            </p>
+            <span class="meta-info">Af Jacob Nørlem-Masters | 14. dec 2026</span>
+          </div>
+        </article>
+
+        <!-- Kort 2 -->
+        <article class="article-card">
+          <img src="Img/dog_tired_img.jpg" alt="Forstoppelse" />
+          <div class="card-body">
+            <h3>Forstoppelse og diarré hos hund</h3>
+            <h4>Årsager og hvad du selv kan gøre</h4>
+            <p>Få overblik over de mest almindelige årsager til maveproblemer hos hunde, og hvornår du bør søge dyrlæge.
+            </p>
+            <span class="meta-info">Af Jacob Nørlem-Masters | 10. dec 2026</span>
+          </div>
+        </article>
+
+        <!-- Kort 3 -->
+        <article class="article-card">
+          <img src="Img/liggande_hund1_img.webp" alt="hudproblemer" />
+          <div class="card-body">
+            <h3>Hudproblemer hos hund</h3>
+            <h4>Symptomer og hvordan ernæring gør en forskel</h4>
+            <p>Opdag tegnene på foderallergi og hudkløe, og hvordan det rette foder kan hjælpe din hund.</p>
+            <span class="meta-info">Af Jacob Nørlem-Masters | 05. dec 2026</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="articles-section">
+      <div class="section-header">
+        <h2>Udvalgte guides & artikler til katte</h2>
+        <!-- Pil til at indikere at man kan scrolle til højre -->
+        <button class="scroll-arrow" aria-label="Se næste artikel">➔</button>
+      </div>
+
+      <!-- Beholder til kortene der scrolles horisontalt -->
+      <div class="article-slider">
+        <!-- Kort 1 -->
+        <article class="article-card">
+          <img src="Img/cat2_img.jfif" alt="Pelspleje i fældetiden" />
+          <div class="card-body">
+            <h3>Pelspleje i fældetiden</h3>
+            <h4>Sådan håndterer du kattens fældning</h4>
+            <p>Få de bedste råd til børstning og pleje, så du mindsker hårbolde og holder kattens pels sund.</p>
+            <span class="meta-info">Af Jacob Nørlem-Masters | 12. dec 2026</span>
+          </div>
+        </article>
+
+        <!-- Kort 2 -->
+        <article class="article-card">
+          <img src="Img/cat_chilling_img.jpg" alt="Katten kradser i møblerne" />
+          <div class="card-body">
+            <h3>Hvorfor kradser katten i møblerne?</h3>
+            <h4>Forstå kattens naturlige adfærd</h4>
+            <p>Lær hvorfor katte har brug for at kradse, og hvordan du dirigerer adfærden over på et kradsetræ.</p>
+            <span class="meta-info">Af Jacob Nørlem-Masters | 08. dec 2026</span>
+          </div>
+        </article>
+
+        <!-- Kort 3 -->
+        <article class="article-card">
+          <img src="Img/cat_sun_img.jpg" alt="Kattens væskeindtag i varmen" />
+          <div class="card-body">
+            <h3>Kattens væskeindtag i varmen</h3>
+            <h4>Sådan får du din kat til at drikke mere vand</h4>
+            <p>Tips til vandfontæner og vådfoder for at forebygge urinvejsproblemer hos katte.</p>
+            <span class="meta-info">Af Jacob Nørlem-Masters | 02. dec 2026</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wellness-section">
+      <div class="section-header">
+        <h2>Sundhed & Pleje</h2>
+        <!-- Pil til at indikere at man kan scrolle til højre på mobil -->
+        <button class="scroll-arrow" aria-label="Se næste kort">➔</button>
+      </div>
+
+      <!-- Slider til kortene på mobil -->
+      <div class="wellness-slider">
+        <!-- Kort 1: Tandpleje -->
+        <article class="wellness-card">
+          <img src="Img/dog_bone_img.jpg" alt="Tandpleje" />
+          <div class="card-body">
+            <h3>Tandpleje</h3>
+            <p>Information om hvordan du stopper tandsten og forebygger tandkødsproblemer.</p>
+          </div>
+        </article>
+
+        <!-- Kort 2: Foderallergi & Følsom mave -->
+        <article class="wellness-card">
+          <img src="Img/dog_bowl_img.jpg" alt="Foderallergi og følsom mave" />
+          <div class="card-body">
+            <h3>Foderallergi & Følsom mave</h3>
+            <p>Vejledning om allergivenligt foder og hydrolyseret kost.</p>
+          </div>
+        </article>
+
+        <!-- Kort 3: Parasitbeskyttelse -->
+        <article class="wellness-card">
+          <img src="Img/dog_grass_img.jpg" alt="Parasitbeskyttelse" />
+          <div class="card-body">
+            <h3>Parasitbeskyttelse</h3>
+            <p>Gode råd omkring loppe- og flåtmidler til dit kæledyr.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <h2>Ofte stillede spørgsmål (FAQ)</h2>
+
+      <!-- Ny omslutande container för griddet -->
+      <div class="faq-grid">
+        <!-- Kategori 1: Sundhed & Foder -->
+        <div class="faq-category">
+          <h3>Sundhed & Foder</h3>
+          <details class="faq-item">
+            <summary>Hvordan ved jeg, om mit kæledyr har foderallergi?</summary>
+            <p>Hyppige symptomer er kløe, rød hud, øreinfektioner eller tilbagevendende tynd mave. Rådfør dig altid med
+              en dyrlæge ved mistanke.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Hvad indebærer jeres smagsgaranti på foder?</summary>
+            <p>Hvis dit kæledyr ikke kan lide foderet, kan du returnere posen (når der er mindst 80% tilbage) og få
+              pengene tilbage eller bytte til en anden variant.</p>
+          </details>
+        </div>
+
+        <!-- Kategori 2: Udstyr & Pleje -->
+        <div class="faq-category">
+          <h3>Udstyr & Pleje</h3>
+          <details class="faq-item">
+            <summary>Hvordan finder jeg den rigtige størrelse sele eller dækken?</summary>
+            <p>Mål dit kæledyrs brystomkreds og ryglængde. Se vores størrelsesguide for at finde de præcise mål til din
+              hund eller kat.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Hvor ofte skal en kanin have frisk hø?</summary>
+            <p>Hø skal udgøre mindst 80-85% af kaninens daglige kost og skal være tilgængeligt ubegrænset hele døgnet.
+            </p>
+          </details>
+        </div>
+
+        <!-- Kategori 3: Bestilling & Rådgivning -->
+        <div class="faq-category">
+          <h3>Bestilling & Rådgivning</h3>
+          <details class="faq-item">
+            <summary>Hvordan fungerer automatisk foderlevering?</summary>
+            <p>Du vælger selv, hvor ofte du vil have foderet leveret. Der er ingen bindingstid, og du kan ændre eller
+              sætte pauser når som helst.</p>
+          </details>
         </div>
       </div>
-    </header>
+      <!-- /faq-grid -->
+    </section>
+  </main>
+  <script>
+    const hamburgerBtn = document.querySelector(".hamburger-btn");
+    const mobileMenu = document.getElementById("mobileMenu");
 
-    <main>
-      <section class="hero">
-        <h1>Læs mere om kæledyr</h1>
-        <h2>Guides, råd og fakta til dine kæledyr</h2>
-        <p>Her finder du ekspertråd, plejeguides og svar på hyppige spørgsmål om hunde, katte, smådyr og mere.</p>
+    hamburgerBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("active");
+    });
+  </script>
+</body>
 
-        <form class="search-box" action="#" method="GET">
-          <label for="search-input">Søg efter emne eller kæledyr...</label>
-          <div class="search-group">
-            <input type="search" id="search-input" placeholder="hvalp, foderallergi, flåter, klipning af kløer..." />
-            <button type="submit" aria-label="Søg">🔍</button>
-          </div>
-        </form>
-      </section>
-
-      <section class="articles-section">
-        <div class="section-header">
-          <h2>Udvalgte guides & artikler til hunde</h2>
-          <!-- Pil til at indikere at man kan scrolle til højre -->
-          <button class="scroll-arrow" aria-label="Se næste artikel">➔</button>
-        </div>
-
-        <!-- Beholder til kortene der scrolles horisontalt -->
-        <div class="article-slider">
-          <!-- Kort 1 -->
-          <article class="article-card">
-            <img src="Img/dog_walk2_img.jfif" alt="Valp promenad" />
-
-            <div class="card-body">
-              <h3>Hvornår må hvalpen gå ud første gang?</h3>
-              <h4>Den komplette guide til den første gåtur</h4>
-              <p>Lær alt om, hvornår hvalpen er klar til sin første tur ud i verden, og hvad du skal være opmærksom på.</p>
-              <span class="meta-info">Af Jacob Nørlem-Masters | 14. dec 2026</span>
-            </div>
-          </article>
-
-          <!-- Kort 2 -->
-          <article class="article-card">
-            <img src="Img/dog_tired_img.jpg" alt="Forstoppelse" />
-            <div class="card-body">
-              <h3>Forstoppelse og diarré hos hund</h3>
-              <h4>Årsager og hvad du selv kan gøre</h4>
-              <p>Få overblik over de mest almindelige årsager til maveproblemer hos hunde, og hvornår du bør søge dyrlæge.</p>
-              <span class="meta-info">Af Jacob Nørlem-Masters | 10. dec 2026</span>
-            </div>
-          </article>
-
-          <!-- Kort 3 -->
-          <article class="article-card">
-            <img src="Img/liggande_hund1_img.webp" alt="hudproblemer" />
-            <div class="card-body">
-              <h3>Hudproblemer hos hund</h3>
-              <h4>Symptomer og hvordan ernæring gør en forskel</h4>
-              <p>Opdag tegnene på foderallergi og hudkløe, og hvordan det rette foder kan hjælpe din hund.</p>
-              <span class="meta-info">Af Jacob Nørlem-Masters | 05. dec 2026</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="articles-section">
-        <div class="section-header">
-          <h2>Udvalgte guides & artikler til katte</h2>
-          <!-- Pil til at indikere at man kan scrolle til højre -->
-          <button class="scroll-arrow" aria-label="Se næste artikel">➔</button>
-        </div>
-
-        <!-- Beholder til kortene der scrolles horisontalt -->
-        <div class="article-slider">
-          <!-- Kort 1 -->
-          <article class="article-card">
-            <img src="Img/cat2_img.jfif" alt="Pelspleje i fældetiden" />
-            <div class="card-body">
-              <h3>Pelspleje i fældetiden</h3>
-              <h4>Sådan håndterer du kattens fældning</h4>
-              <p>Få de bedste råd til børstning og pleje, så du mindsker hårbolde og holder kattens pels sund.</p>
-              <span class="meta-info">Af Jacob Nørlem-Masters | 12. dec 2026</span>
-            </div>
-          </article>
-
-          <!-- Kort 2 -->
-          <article class="article-card">
-            <img src="Img/cat_chilling_img.jpg" alt="Katten kradser i møblerne" />
-            <div class="card-body">
-              <h3>Hvorfor kradser katten i møblerne?</h3>
-              <h4>Forstå kattens naturlige adfærd</h4>
-              <p>Lær hvorfor katte har brug for at kradse, og hvordan du dirigerer adfærden over på et kradsetræ.</p>
-              <span class="meta-info">Af Jacob Nørlem-Masters | 08. dec 2026</span>
-            </div>
-          </article>
-
-          <!-- Kort 3 -->
-          <article class="article-card">
-            <img src="Img/cat_sun_img.jpg" alt="Kattens væskeindtag i varmen" />
-            <div class="card-body">
-              <h3>Kattens væskeindtag i varmen</h3>
-              <h4>Sådan får du din kat til at drikke mere vand</h4>
-              <p>Tips til vandfontæner og vådfoder for at forebygge urinvejsproblemer hos katte.</p>
-              <span class="meta-info">Af Jacob Nørlem-Masters | 02. dec 2026</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="wellness-section">
-        <div class="section-header">
-          <h2>Sundhed & Pleje</h2>
-          <!-- Pil til at indikere at man kan scrolle til højre på mobil -->
-          <button class="scroll-arrow" aria-label="Se næste kort">➔</button>
-        </div>
-
-        <!-- Slider til kortene på mobil -->
-        <div class="wellness-slider">
-          <!-- Kort 1: Tandpleje -->
-          <article class="wellness-card">
-            <img src="Img/dog_bone_img.jpg" alt="Tandpleje" />
-            <div class="card-body">
-              <h3>Tandpleje</h3>
-              <p>Information om hvordan du stopper tandsten og forebygger tandkødsproblemer.</p>
-            </div>
-          </article>
-
-          <!-- Kort 2: Foderallergi & Følsom mave -->
-          <article class="wellness-card">
-            <img src="Img/dog_bowl_img.jpg" alt="Foderallergi og følsom mave" />
-            <div class="card-body">
-              <h3>Foderallergi & Følsom mave</h3>
-              <p>Vejledning om allergivenligt foder og hydrolyseret kost.</p>
-            </div>
-          </article>
-
-          <!-- Kort 3: Parasitbeskyttelse -->
-          <article class="wellness-card">
-            <img src="Img/dog_grass_img.jpg" alt="Parasitbeskyttelse" />
-            <div class="card-body">
-              <h3>Parasitbeskyttelse</h3>
-              <p>Gode råd omkring loppe- og flåtmidler til dit kæledyr.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="faq-section">
-        <h2>Ofte stillede spørgsmål (FAQ)</h2>
-
-        <!-- Ny omslutande container för griddet -->
-        <div class="faq-grid">
-          <!-- Kategori 1: Sundhed & Foder -->
-          <div class="faq-category">
-            <h3>Sundhed & Foder</h3>
-            <details class="faq-item">
-              <summary>Hvordan ved jeg, om mit kæledyr har foderallergi?</summary>
-              <p>Hyppige symptomer er kløe, rød hud, øreinfektioner eller tilbagevendende tynd mave. Rådfør dig altid med en dyrlæge ved mistanke.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Hvad indebærer jeres smagsgaranti på foder?</summary>
-              <p>Hvis dit kæledyr ikke kan lide foderet, kan du returnere posen (når der er mindst 80% tilbage) og få pengene tilbage eller bytte til en anden variant.</p>
-            </details>
-          </div>
-
-          <!-- Kategori 2: Udstyr & Pleje -->
-          <div class="faq-category">
-            <h3>Udstyr & Pleje</h3>
-            <details class="faq-item">
-              <summary>Hvordan finder jeg den rigtige størrelse sele eller dækken?</summary>
-              <p>Mål dit kæledyrs brystomkreds og ryglængde. Se vores størrelsesguide for at finde de præcise mål til din hund eller kat.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Hvor ofte skal en kanin have frisk hø?</summary>
-              <p>Hø skal udgøre mindst 80-85% af kaninens daglige kost og skal være tilgængeligt ubegrænset hele døgnet.</p>
-            </details>
-          </div>
-
-          <!-- Kategori 3: Bestilling & Rådgivning -->
-          <div class="faq-category">
-            <h3>Bestilling & Rådgivning</h3>
-            <details class="faq-item">
-              <summary>Hvordan fungerer automatisk foderlevering?</summary>
-              <p>Du vælger selv, hvor ofte du vil have foderet leveret. Der er ingen bindingstid, og du kan ændre eller sætte pauser når som helst.</p>
-            </details>
-          </div>
-        </div>
-        <!-- /faq-grid -->
-      </section>
-    </main>
-    <script>
-      const hamburgerBtn = document.querySelector(".hamburger-btn");
-      const mobileMenu = document.getElementById("mobileMenu");
-
-      hamburgerBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("active");
-      });
-    </script>
-  </body>
 </html>

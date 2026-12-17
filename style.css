@@ -87,7 +87,6 @@ h1::after {
   width: 56px;
   height: 3px;
   margin: 1rem 0;
-  background-color: #411708;
 }
 
 .content_aboutHero p:not(.eyebrow) {
